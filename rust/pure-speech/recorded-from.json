@@ -1,9 +1,10 @@
 {
   "unit": "src/pure-speech.js",
-  "files": 1,
-  "fingerprint": "f8653ba16527b3a6",
+  "files": 2,
+  "fingerprint": "5bbf7b07f137f4fb",
   "file_sha256": {
-    "src/pure-speech.js": "12e88cf90dcf0110fb115f2dacf27af3a50e2d2e92fa211d02765d74630d0d0e"
+    "src/pure-bridge.js": "0d65099bf8d4e7b1c01cfada2f1de51bbfef70791cdfc54d67ffc8a5a5ea6ea2",
+    "src/pure-speech.js": "f273a88abe92accba1d7509fb20d03ed6a43d243f7d1f793202e1c8f47f85bc7"
   },
   "closure": 2,
   "loosened": {
@@ -25,13 +26,19 @@
   "cases": 364,
   "cases_hash": "dfaec73151b40bee",
   "coverage": {
-    "lines": 28,
-    "reached": 28,
+    "lines": 194,
+    "reached": 77,
     "files": [
       {
+        "file": "src/pure-bridge.js",
+        "lines": 162,
+        "reached": 45,
+        "missed": "17-19, 21-25, 27-52, 54-70, 73-80, 87-89, 91-97, 99-110, 112-127, 129-138, 157-165, 167"
+      },
+      {
         "file": "src/pure-speech.js",
-        "lines": 28,
-        "reached": 28,
+        "lines": 32,
+        "reached": 32,
         "missed": ""
       }
     ]
@@ -42,6 +49,7 @@
   "explored": [],
   "sources": true,
   "ran": [
+    "src/pure-bridge.js",
     "src/pure-speech.js"
   ],
   "runtime": {

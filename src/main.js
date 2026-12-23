@@ -18,6 +18,7 @@ globalThis.pkg = {
     MESON,
 }
 pkg.userAgent = `Foliate/${pkg.version}`
+if (MESON) pkg.libdir = '@libdir@'
 
 GLib.set_prgname(pkg.name)
 setConsoleLogDomain(pkg.name)
@@ -40,9 +41,9 @@ pkg.cachepath = path => GLib.build_filenamev([pkg.cachedir, path])
 
 if (MESON) {
     // when using Meson, load from compiled GResource binary
-    Gio.Resource
-        .load(GLib.build_filenamev(['@datadir@', pkg.name, `${pkg.name}.gresource`]))
-        ._register()
+    const gresource = GLib.getenv('IBOOK_GRESOURCE')
+        ?? GLib.build_filenamev(['@datadir@', pkg.name, `${pkg.name}.gresource`])
+    Gio.Resource.load(gresource)._register()
     const moduledir = '/' + pkg.name.replaceAll('.', '/')
     pkg.modulepath = path => GLib.build_filenamev([moduledir, path])
     pkg.moduleuri = path => `resource://${pkg.modulepath(path)}`

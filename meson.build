@@ -1,6 +1,6 @@
 project('com.github.johnfactotum.Foliate',
     version: '3.3.0',
-    meson_version: '>= 0.59.0',
+    meson_version: '>= 0.62.0',
 )
 
 gnome = import('gnome')
@@ -15,6 +15,7 @@ if get_option('check_runtime_deps')
 endif
 
 subdir('data')
+subdir('rust')
 subdir('src')
 subdir('po')
 

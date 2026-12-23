@@ -1,0 +1,32 @@
+# Build directories
+build/
+target/
+cargo-target/
+
+# Rust build outputs
+**/target/
+**/*.node
+**/pure_*_rs.node
+
+# Meson
+build.ninja
+compile_commands.json
+meson-logs/
+meson-private/
+meson-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test outputs
+/test-results/

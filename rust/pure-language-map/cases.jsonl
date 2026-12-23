@@ -98,17 +98,103 @@
 {"fn":"formatLanguageMap","args":["ünïcödé"],"ok":"ünïcödé","post":true}
 {"fn":"formatLanguageMap","args":[{"ünï":"日本語のテキスト"}],"ok":"日本語のテキスト","post":true}
 {"fn":"formatLanguageMap","args":["ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ","post":true}
-{"fn":"formatLanguageMap","args":["plain title"],"ok":"plain title","post":true,"from":{"source":"inputs","line":1,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":["中文标题"],"ok":"中文标题","post":true,"from":{"source":"inputs","line":2,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":["كتاب عربي"],"ok":"كتاب عربي","post":true,"from":{"source":"inputs","line":3,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":["😀 emoji title"],"ok":"😀 emoji title","post":true,"from":{"source":"inputs","line":4,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[{"ja":"日本語のタイトル","en":"English title"}],"ok":"日本語のタイトル","post":true,"from":{"source":"inputs","line":5,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[{"zh-Hant":"繁體書名","zh-Hans":"简体书名"}],"ok":"繁體書名","post":true,"from":{"source":"inputs","line":6,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[{"ar":"عنوان عربي","fa":"عنوان فارسی"}],"ok":"عنوان عربي","post":true,"from":{"source":"inputs","line":7,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[{}],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":8,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[{"2":"numeric key first","b":"letter key"}],"ok":"numeric key first","post":true,"from":{"source":"inputs","line":9,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[{"":"empty key"}],"ok":"empty key","post":true,"from":{"source":"inputs","line":10,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[null],"ok":"","post":true,"from":{"source":"inputs","line":11,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[],"ok":"","post":true,"from":{"source":"inputs","line":12,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[{"$undefined":true}],"ok":"","post":true,"from":{"source":"inputs","line":13,"file":"tests/characterization/book-info.inputs.jsonl"}}
-{"fn":"formatLanguageMap","args":[""],"ok":"","post":true,"from":{"source":"inputs","line":14,"file":"tests/characterization/book-info.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[[]],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":1,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[null],"ok":"","post":true,"from":{"source":"inputs","line":2,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"a":{"b":"c"}}],"ok":{"b":"c"},"post":true,"from":{"source":"inputs","line":3,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{}],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":4,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"$undefined":true}],"ok":"","post":true,"from":{"source":"inputs","line":5,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["abc"],"ok":"abc","post":true,"from":{"source":"inputs","line":6,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["日本語のテキスト"],"ok":"日本語のテキスト","post":true,"from":{"source":"inputs","line":7,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[true],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":8,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[":"],"ok":":","post":true,"from":{"source":"inputs","line":9,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"b":"日本語のテキスト"}],"ok":"日本語のテキスト","post":true,"from":{"source":"inputs","line":10,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["a..b"],"ok":"a..b","post":true,"from":{"source":"inputs","line":11,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"./x/**/*.json","nav":"Hello World"}],"ok":"./x/**/*.json","post":true,"from":{"source":"inputs","line":12,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["x"],"ok":"x","post":true,"from":{"source":"inputs","line":13,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["Hello World"],"ok":"Hello World","post":true,"from":{"source":"inputs","line":14,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["tab\tseparated"],"ok":"tab\tseparated","post":true,"from":{"source":"inputs","line":15,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"a":"a.b.c","title":"ünïcödé"}],"ok":"a.b.c","post":true,"from":{"source":"inputs","line":16,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["hello world"],"ok":"hello world","post":true,"from":{"source":"inputs","line":17,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"a":"a.b.c","ünï":"😀"}],"ok":"a.b.c","post":true,"from":{"source":"inputs","line":18,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[""],"ok":"","post":true,"from":{"source":"inputs","line":19,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["﻿bom"],"ok":"﻿bom","post":true,"from":{"source":"inputs","line":20,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"ns:key.path"}],"ok":"ns:key.path","post":true,"from":{"source":"inputs","line":21,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"a.b.c","a":"tab\tseparated"}],"ok":"a.b.c","post":true,"from":{"source":"inputs","line":22,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"emoji 👍🏽 mix","home":"straße","ünï":"line1\nline2"}],"ok":"emoji 👍🏽 mix","post":true,"from":{"source":"inputs","line":23,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["  padded  "],"ok":"  padded  ","post":true,"from":{"source":"inputs","line":24,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["trailing."],"ok":"trailing.","post":true,"from":{"source":"inputs","line":25,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["ab"],"ok":"ab","post":true,"from":{"source":"inputs","line":26,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[".leading"],"ok":".leading","post":true,"from":{"source":"inputs","line":27,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"abc"}],"ok":"abc","post":true,"from":{"source":"inputs","line":28,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"tab\tseparated"}],"ok":"tab\tseparated","post":true,"from":{"source":"inputs","line":29,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"日本語のテキストhello","title":"日本語のテキストtrailing."}],"ok":"日本語のテキストhello","post":true,"from":{"source":"inputs","line":30,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["straße"],"ok":"straße","post":true,"from":{"source":"inputs","line":31,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["{name} has {count} items﻿bom"],"ok":"{name} has {count} items﻿bom","post":true,"from":{"source":"inputs","line":32,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"a":"abcé","ünï":"a"}],"ok":"abcé","post":true,"from":{"source":"inputs","line":33,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["abc.leading"],"ok":"abc.leading","post":true,"from":{"source":"inputs","line":34,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[["a",1]],"ok":"a","post":true,"from":{"source":"inputs","line":35,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"home":"straße"}],"ok":"straße","post":true,"from":{"source":"inputs","line":36,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"İstanbul","nav":"😀"}],"ok":"İstanbul","post":true,"from":{"source":"inputs","line":37,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["a.b.c"],"ok":"a.b.c","post":true,"from":{"source":"inputs","line":38,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"title":"abc","b":"ünïcödé","😀":"ünïcödé"}],"ok":"abc","post":true,"from":{"source":"inputs","line":39,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"a":"b"}],"ok":"b","post":true,"from":{"source":"inputs","line":40,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["a:b:ctab\tseparated"],"ok":"a:b:ctab\tseparated","post":true,"from":{"source":"inputs","line":41,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"tab\tseparated"}],"ok":"tab\tseparated","post":true,"from":{"source":"inputs","line":42,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"straßea","a.b":"Hello World","title":"ΣΊΣΥΦΟΣa.b.c"}],"ok":"straßea","post":true,"from":{"source":"inputs","line":43,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["😀"],"ok":"😀","post":true,"from":{"source":"inputs","line":44,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"trailing.","a":"emoji 👍🏽 mix","home":"a..ba:b:c"}],"ok":"trailing.","post":true,"from":{"source":"inputs","line":45,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":"./x/**/*.json:","nav":"a"}],"ok":"./x/**/*.json:","post":true,"from":{"source":"inputs","line":46,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"nav":"ab","a":"trailing.","ünï":"Hello World"}],"ok":"ab","post":true,"from":{"source":"inputs","line":47,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"İstanbul./x/**/*.json"}],"ok":"İstanbul./x/**/*.json","post":true,"from":{"source":"inputs","line":48,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"{name} has {count} items:"}],"ok":"{name} has {count} items:","post":true,"from":{"source":"inputs","line":49,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["{name} has {count} items"],"ok":"{name} has {count} items","post":true,"from":{"source":"inputs","line":50,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":"abc"}],"ok":"abc","post":true,"from":{"source":"inputs","line":51,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"Hello World﻿bom","a.b":".leadingünïcödé"}],"ok":"Hello World﻿bom","post":true,"from":{"source":"inputs","line":52,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"nav":"a:b:c","ünï":"a"}],"ok":"a:b:c","post":true,"from":{"source":"inputs","line":53,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":"./x/**/*.json","home":"trailing.","b":"{name} has {count} items"}],"ok":"./x/**/*.json","post":true,"from":{"source":"inputs","line":54,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["abcns:key.path"],"ok":"abcns:key.path","post":true,"from":{"source":"inputs","line":55,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"a","ünï":".leading","a":"a:b:c"}],"ok":"a","post":true,"from":{"source":"inputs","line":56,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["a😀b😀c"],"ok":"a😀b😀c","post":true,"from":{"source":"inputs","line":57,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["src/a/b.ts"],"ok":"src/a/b.ts","post":true,"from":{"source":"inputs","line":58,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"nav":"key_name-1"}],"ok":"key_name-1","post":true,"from":{"source":"inputs","line":59,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"home":"😀İstanbul","nav":"trailing.","b":"  padded  ünïcödé"}],"ok":"😀İstanbul","post":true,"from":{"source":"inputs","line":60,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"a","10":"日本語のテキストhello world"}],"ok":"a","post":true,"from":{"source":"inputs","line":61,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"hello world","b":"tab\tseparated"}],"ok":"hello world","post":true,"from":{"source":"inputs","line":62,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"home":"İstanbul","title":"ünïcödéHello World"}],"ok":"İstanbul","post":true,"from":{"source":"inputs","line":63,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["line1\nline2"],"ok":"line1\nline2","post":true,"from":{"source":"inputs","line":64,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["日本語のテキストİstanbul"],"ok":"日本語のテキストİstanbul","post":true,"from":{"source":"inputs","line":65,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"","nav":"tab\tseparated"}],"ok":"","post":true,"from":{"source":"inputs","line":66,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"key_name-1","10":"  padded  ","ünï":"{name} has {count} items"}],"ok":"key_name-1","post":true,"from":{"source":"inputs","line":67,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"Hello Worldline1\nline2"}],"ok":"Hello Worldline1\nline2","post":true,"from":{"source":"inputs","line":68,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":"﻿bom"}],"ok":"﻿bom","post":true,"from":{"source":"inputs","line":69,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"title":"😀","a.b":"trailing.a..b"}],"ok":"😀","post":true,"from":{"source":"inputs","line":70,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["ns:key.path"],"ok":"ns:key.path","post":true,"from":{"source":"inputs","line":71,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"ab"}],"ok":"ab","post":true,"from":{"source":"inputs","line":72,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":"a..b","a":":日本語のテキスト"}],"ok":"a..b","post":true,"from":{"source":"inputs","line":73,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"ünïcödéa","b":"ns:key.patha.b.c"}],"ok":"ünïcödéa","post":true,"from":{"source":"inputs","line":74,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"nav":"ünïcödé","a.b":":"}],"ok":"ünïcödé","post":true,"from":{"source":"inputs","line":75,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"b":"trailing.","nav":"  padded  "}],"ok":"trailing.","post":true,"from":{"source":"inputs","line":76,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["étab\tseparated"],"ok":"étab\tseparated","post":true,"from":{"source":"inputs","line":77,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["key_name-1"],"ok":"key_name-1","post":true,"from":{"source":"inputs","line":78,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[0],"ok":"","post":true,"from":{"source":"inputs","line":79,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"nav":"a:b:c"}],"ok":"a:b:c","post":true,"from":{"source":"inputs","line":80,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"a.b":"hellons:key.path"}],"ok":"hellons:key.path","post":true,"from":{"source":"inputs","line":81,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["HELLO"],"ok":"HELLO","post":true,"from":{"source":"inputs","line":82,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"  padded  tab\tseparated","a.b":"a:b:c"}],"ok":"  padded  tab\tseparated","post":true,"from":{"source":"inputs","line":83,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"😀"}],"ok":"😀","post":true,"from":{"source":"inputs","line":84,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["ΣΊΣΥΦΟΣHELLO"],"ok":"ΣΊΣΥΦΟΣHELLO","post":true,"from":{"source":"inputs","line":85,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":"HELLO","nav":"{name} has {count} itemsΣΊΣΥΦΟΣ","title":"日本語のテキストa.b.c"}],"ok":"HELLO","post":true,"from":{"source":"inputs","line":86,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"a.b":"İstanbul"}],"ok":"İstanbul","post":true,"from":{"source":"inputs","line":87,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"nav":"hello worldhello","home":"hello world"}],"ok":"hello worldhello","post":true,"from":{"source":"inputs","line":88,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"./x/**/*.json","ünï":"ns:key.path"}],"ok":"./x/**/*.json","post":true,"from":{"source":"inputs","line":89,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["é"],"ok":"é","post":true,"from":{"source":"inputs","line":90,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"😀":"  padded  ","home":"ab"}],"ok":"  padded  ","post":true,"from":{"source":"inputs","line":91,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":""}],"ok":"","post":true,"from":{"source":"inputs","line":92,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"title":"trailing."}],"ok":"trailing.","post":true,"from":{"source":"inputs","line":93,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"10":"ΣΊΣΥΦΟΣ"}],"ok":"ΣΊΣΥΦΟΣ","post":true,"from":{"source":"inputs","line":94,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"2":"","b":"ünïcödé"}],"ok":"","post":true,"from":{"source":"inputs","line":95,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["hello"],"ok":"hello","post":true,"from":{"source":"inputs","line":96,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"b":"ünïcödé"}],"ok":"ünïcödé","post":true,"from":{"source":"inputs","line":97,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["ünïcödé"],"ok":"ünïcödé","post":true,"from":{"source":"inputs","line":98,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":[{"ünï":"日本語のテキスト"}],"ok":"日本語のテキスト","post":true,"from":{"source":"inputs","line":99,"file":"tests/characterization/language-map.inputs.jsonl"}}
+{"fn":"formatLanguageMap","args":["ΣΊΣΥΦΟΣ"],"ok":"ΣΊΣΥΦΟΣ","post":true,"from":{"source":"inputs","line":100,"file":"tests/characterization/language-map.inputs.jsonl"}}

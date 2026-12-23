@@ -1,4 +1,6 @@
 // Pure helpers extracted from reader/markup.js for the Rust port.
+import { withFallback } from './pure-bridge.js'
+
 // JavaScript's \s and trim() use WhiteSpace + LineTerminator, which includes
 // U+FEFF but excludes U+0085. Keep that exact set.
 const isJSWhitespace = c =>
@@ -22,7 +24,7 @@ const trimJS = str => {
  * @param {string} html
  * @returns {string}
  */
-export const prepareHTML = html => {
+export const prepareHTML = html => withFallback('reader-markup', 'prepareHTML', [html], () => {
     const compact = trimJS(html)
     const chars = Array.from(compact)
     const noNewlines = []
@@ -46,23 +48,24 @@ export const prepareHTML = html => {
         i = j
     }
     return result.join('')
-}
+})
 
 /**
  * Collapse blank lines and protect existing GMarkup entities before unescape.
  * @param {string} html
  * @returns {string}
  */
-export const finalizePangoMarkup = html => {
-    const compact = trimJS(html).replace(/\n{3,}/g, '\n\n')
-    let result = ''
-    for (let i = 0; i < compact.length; i++) {
-        if (compact[i] === '&'
-            && (compact.startsWith('lt;', i + 1)
-                || compact.startsWith('gt;', i + 1)
-                || compact.startsWith('amp;', i + 1))) {
-            result += '&amp;'
-        } else result += compact[i]
-    }
-    return result
-}
+export const finalizePangoMarkup = html => withFallback(
+    'reader-markup', 'finalizePangoMarkup', [html], () => {
+        const compact = trimJS(html).replace(/\n{3,}/g, '\n\n')
+        let result = ''
+        for (let i = 0; i < compact.length; i++) {
+            if (compact[i] === '&'
+                && (compact.startsWith('lt;', i + 1)
+                    || compact.startsWith('gt;', i + 1)
+                    || compact.startsWith('amp;', i + 1))) {
+                result += '&amp;'
+            } else result += compact[i]
+        }
+        return result
+    })

@@ -3,7 +3,7 @@
 {"fn":"formatExcerpt","args":[true],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
 {"fn":"formatExcerpt","args":[["a",1]],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
 {"fn":"formatExcerpt","args":[0],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
-{"fn":"formatExcerpt","args":[null],"error":"Cannot destructure property 'pre' of 'object null' as it is null.","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[null],"error":"Cannot destructure property 'pre' of 'excerpt' as it is null.","error_type":"TypeError","post":true}
 {"fn":"formatExcerpt","args":[{"a":"b"}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
 {"fn":"formatExcerpt","args":[{}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
 {"fn":"formatExcerpt","args":["x"],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}

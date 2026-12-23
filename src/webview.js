@@ -18,14 +18,18 @@ const registerPaths = (name, dirs) => registerScheme(name, req => {
     const path = pkg.MESON
         ? req.get_path().replace(/(?<=\/icons)\/hicolor(?=\/scalable\/)/, '')
         : req.get_path()
-    if (dirs.every(dir => !path.startsWith(dir))) throw new Error()
+    if (dirs.every(dir => !path.startsWith(dir))) {
+        console.error(`registerPaths(${name}): path "${path}" doesn't match any of`, dirs)
+        throw new Error(`Path not allowed: ${path}`)
+    }
     const mime = path.endsWith('.js') || path.endsWith('.mjs') ? 'application/javascript'
         : path.endsWith('.svg') ? 'image/svg+xml' : 'text/html'
     const file = Gio.File.new_for_uri(pkg.moduleuri(path))
     req.finish(file.read(null), -1, mime)
 })
 
-registerPaths('foliate', ['/reader/', '/foliate-js/'])
+// Allow pure-* modules at root level for the foliate scheme (used by WebKit web view)
+registerPaths('foliate', ['/reader/', '/foliate-js/', '/pure-'])
 registerPaths('foliate-opds', ['/opds/', '/foliate-js/', '/icons/', '/common/'])
 registerPaths('foliate-selection-tool', ['/selection-tools/', '/icons/', '/common/'])
 
@@ -141,7 +145,7 @@ export const WebView = GObject.registerClass({
         }
     }
     // the revserse of the `exec` method
-    // scripts in the webview can get response from GJS as a promise
+    // scripts in the web view can get response from GJS as a promise
     provide(name, callback) {
         const handlerName = this.#handlerName + '.' + name
         const handler = makeHandlerStr(handlerName)

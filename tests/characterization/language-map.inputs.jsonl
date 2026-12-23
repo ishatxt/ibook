@@ -1,0 +1,100 @@
+{"fn": "formatLanguageMap", "args": [[]]}
+{"fn": "formatLanguageMap", "args": [null]}
+{"fn": "formatLanguageMap", "args": [{"a": {"b": "c"}}]}
+{"fn": "formatLanguageMap", "args": [{}]}
+{"fn": "formatLanguageMap", "args": [{"$undefined": true}]}
+{"fn": "formatLanguageMap", "args": ["abc"]}
+{"fn": "formatLanguageMap", "args": ["\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8"]}
+{"fn": "formatLanguageMap", "args": [true]}
+{"fn": "formatLanguageMap", "args": [":"]}
+{"fn": "formatLanguageMap", "args": [{"b": "\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8"}]}
+{"fn": "formatLanguageMap", "args": ["a..b"]}
+{"fn": "formatLanguageMap", "args": [{"2": "./x/**/*.json", "nav": "Hello World"}]}
+{"fn": "formatLanguageMap", "args": ["x"]}
+{"fn": "formatLanguageMap", "args": ["Hello World"]}
+{"fn": "formatLanguageMap", "args": ["tab\tseparated"]}
+{"fn": "formatLanguageMap", "args": [{"a": "a.b.c", "title": "\u00fcn\u00efc\u00f6d\u00e9"}]}
+{"fn": "formatLanguageMap", "args": ["hello world"]}
+{"fn": "formatLanguageMap", "args": [{"a": "a.b.c", "\u00fcn\u00ef": "\ud83d\ude00"}]}
+{"fn": "formatLanguageMap", "args": [""]}
+{"fn": "formatLanguageMap", "args": ["\ufeffbom"]}
+{"fn": "formatLanguageMap", "args": [{"2": "ns:key.path"}]}
+{"fn": "formatLanguageMap", "args": [{"10": "a.b.c", "a": "tab\tseparated"}]}
+{"fn": "formatLanguageMap", "args": [{"10": "emoji \ud83d\udc4d\ud83c\udffd mix", "home": "stra\u00dfe", "\u00fcn\u00ef": "line1\nline2"}]}
+{"fn": "formatLanguageMap", "args": ["  padded  "]}
+{"fn": "formatLanguageMap", "args": ["trailing."]}
+{"fn": "formatLanguageMap", "args": ["ab"]}
+{"fn": "formatLanguageMap", "args": [".leading"]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "abc"}]}
+{"fn": "formatLanguageMap", "args": [{"2": "tab\tseparated"}]}
+{"fn": "formatLanguageMap", "args": [{"10": "\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8hello", "title": "\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8trailing."}]}
+{"fn": "formatLanguageMap", "args": ["stra\u00dfe"]}
+{"fn": "formatLanguageMap", "args": ["{name} has {count} items\ufeffbom"]}
+{"fn": "formatLanguageMap", "args": [{"a": "abce\u0301", "\u00fcn\u00ef": "a"}]}
+{"fn": "formatLanguageMap", "args": ["abc.leading"]}
+{"fn": "formatLanguageMap", "args": [["a", 1]]}
+{"fn": "formatLanguageMap", "args": [{"home": "stra\u00dfe"}]}
+{"fn": "formatLanguageMap", "args": [{"2": "\u0130stanbul", "nav": "\ud83d\ude00"}]}
+{"fn": "formatLanguageMap", "args": ["a.b.c"]}
+{"fn": "formatLanguageMap", "args": [{"title": "abc", "b": "\u00fcn\u00efc\u00f6d\u00e9", "\ud83d\ude00": "\u00fcn\u00efc\u00f6d\u00e9"}]}
+{"fn": "formatLanguageMap", "args": [{"a": "b"}]}
+{"fn": "formatLanguageMap", "args": ["a:b:ctab\tseparated"]}
+{"fn": "formatLanguageMap", "args": [{"10": "tab\tseparated"}]}
+{"fn": "formatLanguageMap", "args": [{"2": "stra\u00dfea", "a.b": "Hello World", "title": "\u03a3\u038a\u03a3\u03a5\u03a6\u039f\u03a3a.b.c"}]}
+{"fn": "formatLanguageMap", "args": ["\ud83d\ude00"]}
+{"fn": "formatLanguageMap", "args": [{"10": "trailing.", "a": "emoji \ud83d\udc4d\ud83c\udffd mix", "home": "a..ba:b:c"}]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": "./x/**/*.json:", "nav": "a"}]}
+{"fn": "formatLanguageMap", "args": [{"nav": "ab", "a": "trailing.", "\u00fcn\u00ef": "Hello World"}]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "\u0130stanbul./x/**/*.json"}]}
+{"fn": "formatLanguageMap", "args": [{"10": "{name} has {count} items:"}]}
+{"fn": "formatLanguageMap", "args": ["{name} has {count} items"]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": "abc"}]}
+{"fn": "formatLanguageMap", "args": [{"10": "Hello World\ufeffbom", "a.b": ".leading\u00fcn\u00efc\u00f6d\u00e9"}]}
+{"fn": "formatLanguageMap", "args": [{"nav": "a:b:c", "\u00fcn\u00ef": "a"}]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": "./x/**/*.json", "home": "trailing.", "b": "{name} has {count} items"}]}
+{"fn": "formatLanguageMap", "args": ["abcns:key.path"]}
+{"fn": "formatLanguageMap", "args": [{"2": "a", "\u00fcn\u00ef": ".leading", "a": "a:b:c"}]}
+{"fn": "formatLanguageMap", "args": ["a\ud83d\ude00b\ud83d\ude00c"]}
+{"fn": "formatLanguageMap", "args": ["src/a/b.ts"]}
+{"fn": "formatLanguageMap", "args": [{"nav": "key_name-1"}]}
+{"fn": "formatLanguageMap", "args": [{"home": "\ud83d\ude00\u0130stanbul", "nav": "trailing.", "b": "  padded  \u00fcn\u00efc\u00f6d\u00e9"}]}
+{"fn": "formatLanguageMap", "args": [{"2": "a", "10": "\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8hello world"}]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "hello world", "b": "tab\tseparated"}]}
+{"fn": "formatLanguageMap", "args": [{"home": "\u0130stanbul", "title": "\u00fcn\u00efc\u00f6d\u00e9Hello World"}]}
+{"fn": "formatLanguageMap", "args": ["line1\nline2"]}
+{"fn": "formatLanguageMap", "args": ["\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8\u0130stanbul"]}
+{"fn": "formatLanguageMap", "args": [{"10": "", "nav": "tab\tseparated"}]}
+{"fn": "formatLanguageMap", "args": [{"2": "key_name-1", "10": "  padded  ", "\u00fcn\u00ef": "{name} has {count} items"}]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "Hello Worldline1\nline2"}]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": "\ufeffbom"}]}
+{"fn": "formatLanguageMap", "args": [{"title": "\ud83d\ude00", "a.b": "trailing.a..b"}]}
+{"fn": "formatLanguageMap", "args": ["ns:key.path"]}
+{"fn": "formatLanguageMap", "args": [{"2": "ab"}]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": "a..b", "a": ":\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8"}]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "\u00fcn\u00efc\u00f6d\u00e9a", "b": "ns:key.patha.b.c"}]}
+{"fn": "formatLanguageMap", "args": [{"nav": "\u00fcn\u00efc\u00f6d\u00e9", "a.b": ":"}]}
+{"fn": "formatLanguageMap", "args": [{"b": "trailing.", "nav": "  padded  "}]}
+{"fn": "formatLanguageMap", "args": ["e\u0301tab\tseparated"]}
+{"fn": "formatLanguageMap", "args": ["key_name-1"]}
+{"fn": "formatLanguageMap", "args": [0]}
+{"fn": "formatLanguageMap", "args": [{"nav": "a:b:c"}]}
+{"fn": "formatLanguageMap", "args": [{"a.b": "hellons:key.path"}]}
+{"fn": "formatLanguageMap", "args": ["HELLO"]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "  padded  tab\tseparated", "a.b": "a:b:c"}]}
+{"fn": "formatLanguageMap", "args": [{"10": "\ud83d\ude00"}]}
+{"fn": "formatLanguageMap", "args": ["\u03a3\u038a\u03a3\u03a5\u03a6\u039f\u03a3HELLO"]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": "HELLO", "nav": "{name} has {count} items\u03a3\u038a\u03a3\u03a5\u03a6\u039f\u03a3", "title": "\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8a.b.c"}]}
+{"fn": "formatLanguageMap", "args": [{"a.b": "\u0130stanbul"}]}
+{"fn": "formatLanguageMap", "args": [{"nav": "hello worldhello", "home": "hello world"}]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "./x/**/*.json", "\u00fcn\u00ef": "ns:key.path"}]}
+{"fn": "formatLanguageMap", "args": ["e\u0301"]}
+{"fn": "formatLanguageMap", "args": [{"\ud83d\ude00": "  padded  ", "home": "ab"}]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": ""}]}
+{"fn": "formatLanguageMap", "args": [{"title": "trailing."}]}
+{"fn": "formatLanguageMap", "args": [{"10": "\u03a3\u038a\u03a3\u03a5\u03a6\u039f\u03a3"}]}
+{"fn": "formatLanguageMap", "args": [{"2": "", "b": "\u00fcn\u00efc\u00f6d\u00e9"}]}
+{"fn": "formatLanguageMap", "args": ["hello"]}
+{"fn": "formatLanguageMap", "args": [{"b": "\u00fcn\u00efc\u00f6d\u00e9"}]}
+{"fn": "formatLanguageMap", "args": ["\u00fcn\u00efc\u00f6d\u00e9"]}
+{"fn": "formatLanguageMap", "args": [{"\u00fcn\u00ef": "\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8"}]}
+{"fn": "formatLanguageMap", "args": ["\u03a3\u038a\u03a3\u03a5\u03a6\u039f\u03a3"]}

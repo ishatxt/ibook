@@ -45,7 +45,9 @@ fn escape_markup_text(text: &str) -> String {
 /// Port of `formatExcerpt` (`src/pure-search.js:15`).
 pub fn format_excerpt(arg0: serde_json::Value) -> Result<String, String> {
     if arg0.is_null() || crate::js::is_undefined(&arg0) {
-        return Err("TypeError: Cannot destructure excerpt as it is null or undefined".into());
+        return Err(
+            "TypeError: Cannot destructure property 'pre' of 'excerpt' as it is null.".into(),
+        );
     }
     let pre = as_js_string(&field(&arg0, "pre")).ok_or_else(|| {
         "TypeError: Cannot read properties of undefined (reading 'replace')".to_string()

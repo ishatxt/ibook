@@ -1,15 +1,16 @@
 {
   "unit": "src/pure-reader-markup.js",
-  "files": 1,
-  "fingerprint": "dc63155e6d762caa",
+  "files": 2,
+  "fingerprint": "cb4628ede340a060",
   "file_sha256": {
-    "src/pure-reader-markup.js": "d7965521c58cbc3975e9db9d6ec03c0d96e34fb802dc6aa9f1ff8e28d6f7f215"
+    "src/pure-bridge.js": "0d65099bf8d4e7b1c01cfada2f1de51bbfef70791cdfc54d67ffc8a5a5ea6ea2",
+    "src/pure-reader-markup.js": "492c035ba4baedf40e1be8b89098de831bfb8fe03de2e23f74c8827cd58e8f08"
   },
   "closure": 2,
   "loosened": {
     "float_tolerance": null,
     "ignore_key_order": false,
-    "messages": false,
+    "messages": true,
     "no_messages": false
   },
   "time_zone": {
@@ -25,13 +26,19 @@
   "cases": 263,
   "cases_hash": "6ec484398069f1c2",
   "coverage": {
-    "lines": 65,
-    "reached": 65,
+    "lines": 229,
+    "reached": 112,
     "files": [
       {
+        "file": "src/pure-bridge.js",
+        "lines": 162,
+        "reached": 45,
+        "missed": "17-19, 21-25, 27-52, 54-70, 73-80, 87-89, 91-97, 99-110, 112-127, 129-138, 157-165, 167"
+      },
+      {
         "file": "src/pure-reader-markup.js",
-        "lines": 65,
-        "reached": 65,
+        "lines": 67,
+        "reached": 67,
         "missed": ""
       }
     ]
@@ -42,6 +49,7 @@
   "explored": [],
   "sources": true,
   "ran": [
+    "src/pure-bridge.js",
     "src/pure-reader-markup.js"
   ],
   "runtime": {
@@ -61,7 +69,8 @@
       "--inputs",
       "tests/characterization/reader-markup.inputs.jsonl",
       "--count",
-      "100"
+      "100",
+      "--messages"
     ],
     "cwd": "../.."
   }

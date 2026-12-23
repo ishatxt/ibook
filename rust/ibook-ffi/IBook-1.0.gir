@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<repository version="1.2"
+  xmlns="http://www.gtk.org/introspection/core/1.0"
+  xmlns:c="http://www.gtk.org/introspection/c/1.0"
+  xmlns:glib="http://www.gtk.org/introspection/glib/1.0">
+  <namespace name="IBook" version="1.0" shared-library="libibook_ffi.so"
+    c:identifier-prefixes="ibook" c:symbol-prefixes="ibook_ffi">
+    <function name="abi_version" c:identifier="ibook_ffi_abi_version" introspectable="1">
+      <return-value transfer-ownership="none">
+        <type name="guint32" c:type="guint32"/>
+      </return-value>
+    </function>
+    <function name="call" c:identifier="ibook_ffi_call" introspectable="1">
+      <return-value transfer-ownership="full">
+        <type name="utf8" c:type="gchar*"/>
+      </return-value>
+      <parameters>
+        <parameter name="namespace" transfer-ownership="none">
+          <type name="utf8" c:type="const gchar*"/>
+        </parameter>
+        <parameter name="method" transfer-ownership="none">
+          <type name="utf8" c:type="const gchar*"/>
+        </parameter>
+        <parameter name="arguments_json" transfer-ownership="none">
+          <type name="utf8" c:type="const gchar*"/>
+        </parameter>
+      </parameters>
+    </function>
+  </namespace>
+</repository>

@@ -1,9 +1,10 @@
 {
   "unit": "src/pure-gresource.js",
-  "files": 1,
-  "fingerprint": "230cd9782f21fd26",
+  "files": 2,
+  "fingerprint": "02ac63f6435ab90b",
   "file_sha256": {
-    "src/pure-gresource.js": "dccf72b6212e8bbbb9421809c73ba82b454572c6ca65670363a2e409477b30d6"
+    "src/pure-bridge.js": "0d65099bf8d4e7b1c01cfada2f1de51bbfef70791cdfc54d67ffc8a5a5ea6ea2",
+    "src/pure-gresource.js": "ed96af8033837c71abed2f74521b4aeb705670c44f4dab61fa43045174b5f789"
   },
   "closure": 2,
   "loosened": {
@@ -25,13 +26,19 @@
   "cases": 357,
   "cases_hash": "400868de960f5404",
   "coverage": {
-    "lines": 33,
-    "reached": 33,
+    "lines": 199,
+    "reached": 82,
     "files": [
       {
+        "file": "src/pure-bridge.js",
+        "lines": 162,
+        "reached": 45,
+        "missed": "17-19, 21-25, 27-52, 54-70, 73-80, 87-89, 91-97, 99-110, 112-127, 129-138, 157-165, 167"
+      },
+      {
         "file": "src/pure-gresource.js",
-        "lines": 33,
-        "reached": 33,
+        "lines": 37,
+        "reached": 37,
         "missed": ""
       }
     ]
@@ -42,6 +49,7 @@
   "explored": [],
   "sources": true,
   "ran": [
+    "src/pure-bridge.js",
     "src/pure-gresource.js"
   ],
   "runtime": {

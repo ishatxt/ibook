@@ -1,15 +1,16 @@
 {
   "unit": "src/pure-search.js",
-  "files": 1,
-  "fingerprint": "f7d97db7f6aae509",
+  "files": 2,
+  "fingerprint": "e5d132ba74fc3960",
   "file_sha256": {
-    "src/pure-search.js": "fb107d035c9a64166ecfa1c199d659cd94971a8acb8ad97a6d008f5394995ec7"
+    "src/pure-bridge.js": "0d65099bf8d4e7b1c01cfada2f1de51bbfef70791cdfc54d67ffc8a5a5ea6ea2",
+    "src/pure-search.js": "9f50f061e042e5263b66cb1b7a1fb059bb3492bd586f203d83cfa186a7712327"
   },
   "closure": 2,
   "loosened": {
     "float_tolerance": null,
     "ignore_key_order": false,
-    "messages": false,
+    "messages": true,
     "no_messages": false
   },
   "time_zone": {
@@ -23,15 +24,21 @@
     "LANG": "en_IN.UTF-8"
   },
   "cases": 22,
-  "cases_hash": "5fe5b68ff59b4c5b",
+  "cases_hash": "e6a87847c363a7e8",
   "coverage": {
-    "lines": 17,
-    "reached": 17,
+    "lines": 183,
+    "reached": 66,
     "files": [
       {
+        "file": "src/pure-bridge.js",
+        "lines": 162,
+        "reached": 45,
+        "missed": "17-19, 21-25, 27-52, 54-70, 73-80, 87-89, 91-97, 99-110, 112-127, 129-138, 157-165, 167"
+      },
+      {
         "file": "src/pure-search.js",
-        "lines": 17,
-        "reached": 17,
+        "lines": 21,
+        "reached": 21,
         "missed": ""
       }
     ]
@@ -42,6 +49,7 @@
   "explored": [],
   "sources": true,
   "ran": [
+    "src/pure-bridge.js",
     "src/pure-search.js"
   ],
   "runtime": {
@@ -61,7 +69,8 @@
       "--inputs",
       "tests/characterization/search.inputs.jsonl",
       "--count",
-      "100"
+      "100",
+      "--messages"
     ],
     "cwd": "../.."
   }

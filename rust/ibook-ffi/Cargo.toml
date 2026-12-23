@@ -1,0 +1,30 @@
+[package]
+name = "ibook-ffi"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "C ABI bridge exposing ibook's verified pure Rust kernels to GJS"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+libc = "0.2"
+serde_json = { version = "1", features = ["preserve_order"] }
+pure-format-rs = { path = "../pure-format", default-features = false }
+pure-gresource-rs = { path = "../pure-gresource", default-features = false }
+pure-image-viewer-rs = { path = "../pure-image-viewer", default-features = false }
+pure-language-map-rs = { path = "../pure-language-map", default-features = false }
+pure-reader-markup-rs = { path = "../pure-reader-markup", default-features = false }
+pure-search-rs = { path = "../pure-search", default-features = false }
+pure-speech-rs = { path = "../pure-speech", default-features = false }
+pure-themes-rs = { path = "../pure-themes", default-features = false }
+pure-toc-rs = { path = "../pure-toc", default-features = false }
+pure-utils-rs = { path = "../pure-utils", default-features = false }
+
+[profile.release]
+lto = true
+strip = true
+
+[workspace]

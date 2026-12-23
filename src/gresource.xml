@@ -10,6 +10,7 @@
     <file>image-viewer.js</file>
     <file>library.js</file>
     <file>navbar.js</file>
+    <file>pure-bridge.js</file>
     <file>pure-format.js</file>
     <file>pure-gresource.js</file>
     <file>pure-image-viewer.js</file>
