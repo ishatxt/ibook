@@ -1,0 +1,357 @@
+{"fn":"matchesFilter","args":["a",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",[],["abc","./x/**/*.json"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["trailing.",[":","ünïcödé","İstanbul"],["  padded  src/a/b.ts","src/a/b.ts"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["line1\nline2",["straße","hello","./x/**/*.jsonkey_name-1"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["trailing.",["日本語のテキスト","HELLO","line1\nline2"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a😀b😀c",["İstanbul"],["a",".leading",".leadingHello World"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["日本語のテキストns:key.path",["é"],[".leading","hello world","﻿bom"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["﻿boma",["a:b:c"],["é"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["tab\tseparated",["trailing.","trailing.","a..b"],["key_name-1","  padded  ","a..ba😀b😀c"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a:b:c",["ns:key.path"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["key_name-1a.b.c",[],["hello world"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["{name} has {count} items",["ΣΊΣΥΦΟΣ"],["😀"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["./x/**/*.json",[],["ns:key.path"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a..b",["src/a/b.ts","İstanbulhello world","straße"],["a😀b😀c","İstanbul","HELLO"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["line1\nline2",[],[".leading","a:b:c",".leading"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbul./x/**/*.json",[],["a..b","a😀b😀c"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["  padded  ",["  padded  ","ünïcödé"],["straße"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["é",[],["ünïcödé","HELLO"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["é",["src/a/b.tsa"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a:b:c",[],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",[],["hello worldline1\nline2","helloa..b"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["{name} has {count} items",["a..b","{name} has {count} items"],["trailing."]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a:b:cline1\nline2",["line1\nline2","ΣΊΣΥΦΟΣ","tab\tseparated"],["ünïcödé"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["ns:key.path",["a:b:c","  padded  "],["a..b{name} has {count} items","Hello World"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["HELLOHello World",["﻿bom",".leading"],["a😀b😀c",".leading","  padded  a"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["straße",[],["abcé","a:b:c","./x/**/*.json"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["😀﻿bom",["éa..b","a:b:cİstanbul","emoji 👍🏽 mix"],["tab\tseparated",":"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a..bünïcödé",["İstanbul"],["a",":"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":[".leading",["","  padded  ","./x/**/*.jsona😀b😀c"],["😀😀","é﻿bom"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["hello",["﻿bom","a..b"],["  padded  "]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbultrailing.",[],["日本語のテキスト"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["Hello World",["src/a/b.ts"],["a.b.c","abca"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["emoji 👍🏽 mix",["  padded  "],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a:b:c",[],["a:b:c"]],"ok":true,"post":true}
+{"fn":"matchesFilter","args":["line1\nline2",["İstanbul","İstanbul","key_name-1"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":[":",[],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["emoji 👍🏽 mixa:b:c",["a..b","hello world","ab"],["ΣΊΣΥΦΟΣ","a.b.c","abcΣΊΣΥΦΟΣ"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["﻿bom",["emoji 👍🏽 mixHello World","tab\tseparated"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["key_name-1",[],["😀İstanbul","Hello World"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["  padded  a.b.c",["./x/**/*.json","a..b","日本語のテキストİstanbul"],["a:b:c","日本語のテキスト","ΣΊΣΥΦΟΣkey_name-1"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a:b:c😀",["ΣΊΣΥΦΟΣ","a.b.ctab\tseparated","src/a/b.ts"],["İstanbul"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["aemoji 👍🏽 mix",["a"],["ab","ns:key.path"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["  padded  a",["src/a/b.tsHello World","ab"],["{name} has {count} items","HELLO","emoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbul",["😀","a..b"],["key_name-1"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":[".leading",["ünïcödé",":a","ünïcödé"],["Hello Worldemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbul",["{name} has {count} items","ab"],["ΣΊΣΥΦΟΣ"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":[":",["a😀b😀c"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["key_name-1",[],["ünïcödé"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a..ba",["ΣΊΣΥΦΟΣ","ns:key.path","ns:key.path"],["./x/**/*.json","日本語のテキスト"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["  padded  ",["straße"],["tab\tseparated"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["key_name-1",["helloa","a","Hello World"],["😀","a","﻿bom"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a:b:c",[],["ΣΊΣΥΦΟΣ{name} has {count} items","ünïcödé","straße"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbul",[],["ünïcödé","a..b"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["Hello World{name} has {count} items",["hello","ΣΊΣΥΦΟΣemoji 👍🏽 mix","a"],["{name} has {count} items","src/a/b.ts"]],"ok":true,"post":true}
+{"fn":"matchesFilter","args":["./x/**/*.json",["étrailing.","emoji 👍🏽 mix"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["é",["a.b.chello","key_name-1","日本語のテキストa😀b😀c"],["ab","İstanbul","abc"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["straße",[],["trailing."]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["HELLO",["ab"],["﻿bom","emoji 👍🏽 mix:","ΣΊΣΥΦΟΣ"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["é",["ΣΊΣΥΦΟΣ","a:b:c"],["tab\tseparated","tab\tseparated","ab"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":[":HELLO",["emoji 👍🏽 mix","İstanbul"],["emoji 👍🏽 mix","key_name-1"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":[":é",[],["ΣΊΣΥΦΟΣ"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["key_name-1",["﻿bom","emoji 👍🏽 mix"],["{name} has {count} items.leading","é","{name} has {count} itemshello"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["key_name-1src/a/b.ts",["straße"],["{name} has {count} items"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["﻿bom",[".leading","{name} has {count} itemsHello World","a:b:c"],["😀","hello"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["tab\tseparated",["tab\tseparated","a😀b😀c","line1\nline2"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["日本語のテキスト",["ünïcödé","a..b"],[""]],"ok":true,"post":true}
+{"fn":"matchesFilter","args":["﻿bom",["trailing.","tab\tseparated"],["a😀b😀c","ΣΊΣΥΦΟΣhello","a..b"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["HELLO",[],["a😀b😀c","hello"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",["emoji 👍🏽 mix","a",".leading"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbulns:key.path",[""],["abc","  padded  ","src/a/b.tsa.b.c"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a.b.c",["日本語のテキスト","😀"],["tab\tseparated","line1\nline2","emoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["ab",["line1\nline2tab\tseparated","","日本語のテキスト"],["a.b.c","trailing.",".leading"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a😀b😀c",[],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a.b.c",[],["aa.b.c","ünïcödéa😀b😀c"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["hello",["trailing.","日本語のテキストsrc/a/b.ts","tab\tseparated"],["İstanbul","HELLOhello world"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["straße./x/**/*.json",["hello","a:b:c","  padded  "],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["😀",["  padded  ","a","straße"],["src/a/b.ts"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["./x/**/*.jsonHello World",[],["İstanbul"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["emoji 👍🏽 mix",["key_name-1","ns:key.path"],["ünïcödé"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["trailing.straße",["日本語のテキスト"],["ΣΊΣΥΦΟΣ",".leading"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbul",[],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a:b:c",[],["é","./x/**/*.json","src/a/b.ts"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["ab",["ünïcödé","日本語のテキスト","abc"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a😀b😀c",["a:b:c","emoji 👍🏽 mix","İstanbul"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",[".leading",""],[".leading","Hello World","HELLO"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":[".leading",["😀","ab","a:b:cabc"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["HELLOΣΊΣΥΦΟΣ",["","a:b:c","ΣΊΣΥΦΟΣ"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a..b",[":","﻿bom"],["İstanbul"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["line1\nline2",["a.b.c","ünïcödé",""],["ünïcödé","😀"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["HELLO",[],["emoji 👍🏽 mixhello","line1\nline2"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["HELLO",[],["abc"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a.b.c",["a😀b😀chello","﻿bomHELLO"],["a.b.c","emoji 👍🏽 mix","src/a/b.ts"]],"ok":true,"post":true}
+{"fn":"matchesFilter","args":["src/a/b.ts",[],["tab\tseparated","line1\nline2key_name-1"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["Hello World",["é","HELLOünïcödé"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["key_name-1",["src/a/b.ts"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["src/a/b.tsab",["Hello World","straße",":"],["a😀b😀c日本語のテキスト","😀{name} has {count} items","a:b:c"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a😀b😀ca😀b😀c",["a😀b😀c"],["src/a/b.ts"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["é",[".leadingİstanbul","a😀b😀c"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["😀",[":","日本語のテキストHELLO","a"],["","ünïcödé","﻿bom"]],"ok":true,"post":true}
+{"fn":"matchesFilter","args":[".leading",["src/a/b.ts﻿bom","hello world","trailing.trailing."],["tab\tseparated","hello"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["héllo wörld",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["👍🏽 thumbs",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["日本語",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["é",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["İstanbul",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["straße",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["ılık ırmak",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["👨‍👩‍👧 family",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a b",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["ΣΊΣΥΦΟΣ",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a😀b",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["﻿bom",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a²b x½ y①",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["aⅠb Ⅻ",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a𐐀b 𝐀bc",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["कि ٣٤",["ans:key.path","tab\tseparated",":./x/**/*.json"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",[],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",["b","a","B","é","10","9","a"],["a:b:c","helloemoji 👍🏽 mix"]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",["ans:key.path","tab\tseparated",":./x/**/*.json"],[]],"ok":{"$undefined":true},"post":true}
+{"fn":"matchesFilter","args":["a",["ans:key.path","tab\tseparated",":./x/**/*.json"],["b","a","B","é","10","9","a"]],"ok":true,"post":true}
+{"fn":"formatFile","args":["line1\nline2:",true],"ok":"<file compressed=\"true\">line1\nline2:</file>","post":true}
+{"fn":"formatFile","args":["ns:key.path",true],"ok":"<file compressed=\"true\">ns:key.path</file>","post":true}
+{"fn":"formatFile","args":["ns:key.patha..b",false],"ok":"<file>ns:key.patha..b</file>","post":true}
+{"fn":"formatFile","args":["😀",true],"ok":"<file compressed=\"true\">😀</file>","post":true}
+{"fn":"formatFile","args":["src/a/b.ts",true],"ok":"<file compressed=\"true\">src/a/b.ts</file>","post":true}
+{"fn":"formatFile","args":[".leadinga😀b😀c",true],"ok":"<file compressed=\"true\">.leadinga😀b😀c</file>","post":true}
+{"fn":"formatFile","args":["ünïcödé  padded  ",true],"ok":"<file compressed=\"true\">ünïcödé  padded  </file>","post":true}
+{"fn":"formatFile","args":[".leading",false],"ok":"<file>.leading</file>","post":true}
+{"fn":"formatFile","args":["hello",true],"ok":"<file compressed=\"true\">hello</file>","post":true}
+{"fn":"formatFile","args":["straße",false],"ok":"<file>straße</file>","post":true}
+{"fn":"formatFile","args":["src/a/b.tsabc",true],"ok":"<file compressed=\"true\">src/a/b.tsabc</file>","post":true}
+{"fn":"formatFile","args":["key_name-1",true],"ok":"<file compressed=\"true\">key_name-1</file>","post":true}
+{"fn":"formatFile","args":["trailing.",true],"ok":"<file compressed=\"true\">trailing.</file>","post":true}
+{"fn":"formatFile","args":["./x/**/*.json",false],"ok":"<file>./x/**/*.json</file>","post":true}
+{"fn":"formatFile","args":["{name} has {count} items",true],"ok":"<file compressed=\"true\">{name} has {count} items</file>","post":true}
+{"fn":"formatFile","args":["hello",false],"ok":"<file>hello</file>","post":true}
+{"fn":"formatFile","args":["hello world",true],"ok":"<file compressed=\"true\">hello world</file>","post":true}
+{"fn":"formatFile","args":["a..b.leading",false],"ok":"<file>a..b.leading</file>","post":true}
+{"fn":"formatFile","args":["a..b",true],"ok":"<file compressed=\"true\">a..b</file>","post":true}
+{"fn":"formatFile","args":["a",true],"ok":"<file compressed=\"true\">a</file>","post":true}
+{"fn":"formatFile","args":["tab\tseparated",false],"ok":"<file>tab\tseparated</file>","post":true}
+{"fn":"formatFile","args":["tab\tseparatedab",true],"ok":"<file compressed=\"true\">tab\tseparatedab</file>","post":true}
+{"fn":"formatFile","args":["Hello World",false],"ok":"<file>Hello World</file>","post":true}
+{"fn":"formatFile","args":["hello world",false],"ok":"<file>hello world</file>","post":true}
+{"fn":"formatFile","args":["a..b",false],"ok":"<file>a..b</file>","post":true}
+{"fn":"formatFile","args":["a.b.ckey_name-1",false],"ok":"<file>a.b.ckey_name-1</file>","post":true}
+{"fn":"formatFile","args":["line1\nline2",true],"ok":"<file compressed=\"true\">line1\nline2</file>","post":true}
+{"fn":"formatFile","args":["﻿bom",false],"ok":"<file>﻿bom</file>","post":true}
+{"fn":"formatFile","args":["./x/**/*.json",true],"ok":"<file compressed=\"true\">./x/**/*.json</file>","post":true}
+{"fn":"formatFile","args":["😀",false],"ok":"<file>😀</file>","post":true}
+{"fn":"formatFile","args":["😀  padded  ",true],"ok":"<file compressed=\"true\">😀  padded  </file>","post":true}
+{"fn":"formatFile","args":["a😀b😀c",false],"ok":"<file>a😀b😀c</file>","post":true}
+{"fn":"formatFile","args":["helloΣΊΣΥΦΟΣ",false],"ok":"<file>helloΣΊΣΥΦΟΣ</file>","post":true}
+{"fn":"formatFile","args":[":",false],"ok":"<file>:</file>","post":true}
+{"fn":"formatFile","args":["İstanbul",true],"ok":"<file compressed=\"true\">İstanbul</file>","post":true}
+{"fn":"formatFile","args":["İstanbul",false],"ok":"<file>İstanbul</file>","post":true}
+{"fn":"formatFile","args":["a:b:ctrailing.",false],"ok":"<file>a:b:ctrailing.</file>","post":true}
+{"fn":"formatFile","args":["  padded  ",true],"ok":"<file compressed=\"true\">  padded  </file>","post":true}
+{"fn":"formatFile","args":["HELLO",false],"ok":"<file>HELLO</file>","post":true}
+{"fn":"formatFile","args":["a😀b😀c",true],"ok":"<file compressed=\"true\">a😀b😀c</file>","post":true}
+{"fn":"formatFile","args":["ΣΊΣΥΦΟΣabc",false],"ok":"<file>ΣΊΣΥΦΟΣabc</file>","post":true}
+{"fn":"formatFile","args":["a.b.c",false],"ok":"<file>a.b.c</file>","post":true}
+{"fn":"formatFile","args":["Hello World",true],"ok":"<file compressed=\"true\">Hello World</file>","post":true}
+{"fn":"formatFile","args":["ab",false],"ok":"<file>ab</file>","post":true}
+{"fn":"formatFile","args":["line1\nline2Hello World",true],"ok":"<file compressed=\"true\">line1\nline2Hello World</file>","post":true}
+{"fn":"formatFile","args":["./x/**/*.jsoné",true],"ok":"<file compressed=\"true\">./x/**/*.jsoné</file>","post":true}
+{"fn":"formatFile","args":["日本語のテキスト",true],"ok":"<file compressed=\"true\">日本語のテキスト</file>","post":true}
+{"fn":"formatFile","args":["ünïcödé",false],"ok":"<file>ünïcödé</file>","post":true}
+{"fn":"formatFile","args":["line1\nline2",false],"ok":"<file>line1\nline2</file>","post":true}
+{"fn":"formatFile","args":["{name} has {count} items",false],"ok":"<file>{name} has {count} items</file>","post":true}
+{"fn":"formatFile","args":["ns:key.path",false],"ok":"<file>ns:key.path</file>","post":true}
+{"fn":"formatFile","args":["a:b:c",false],"ok":"<file>a:b:c</file>","post":true}
+{"fn":"formatFile","args":["a😀b😀csrc/a/b.ts",true],"ok":"<file compressed=\"true\">a😀b😀csrc/a/b.ts</file>","post":true}
+{"fn":"formatFile","args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix",false],"ok":"<file>ΣΊΣΥΦΟΣemoji 👍🏽 mix</file>","post":true}
+{"fn":"formatFile","args":["",true],"ok":"<file compressed=\"true\"></file>","post":true}
+{"fn":"formatFile","args":["a:b:c",true],"ok":"<file compressed=\"true\">a:b:c</file>","post":true}
+{"fn":"formatFile","args":["日本語のテキストİstanbul",false],"ok":"<file>日本語のテキストİstanbul</file>","post":true}
+{"fn":"formatFile","args":["ΣΊΣΥΦΟΣ",true],"ok":"<file compressed=\"true\">ΣΊΣΥΦΟΣ</file>","post":true}
+{"fn":"formatFile","args":["ünïcödé",true],"ok":"<file compressed=\"true\">ünïcödé</file>","post":true}
+{"fn":"formatFile","args":["emoji 👍🏽 mix😀",false],"ok":"<file>emoji 👍🏽 mix😀</file>","post":true}
+{"fn":"formatFile","args":["hello worldHELLO",false],"ok":"<file>hello worldHELLO</file>","post":true}
+{"fn":"formatFile","args":["src/a/b.ts{name} has {count} items",false],"ok":"<file>src/a/b.ts{name} has {count} items</file>","post":true}
+{"fn":"formatFile","args":["﻿bom",true],"ok":"<file compressed=\"true\">﻿bom</file>","post":true}
+{"fn":"formatFile","args":["  padded  ",false],"ok":"<file>  padded  </file>","post":true}
+{"fn":"formatFile","args":["a.b.ctab\tseparated",true],"ok":"<file compressed=\"true\">a.b.ctab\tseparated</file>","post":true}
+{"fn":"formatFile","args":["  padded  .leading",true],"ok":"<file compressed=\"true\">  padded  .leading</file>","post":true}
+{"fn":"formatFile","args":["日本語のテキスト",false],"ok":"<file>日本語のテキスト</file>","post":true}
+{"fn":"formatFile","args":["abc",true],"ok":"<file compressed=\"true\">abc</file>","post":true}
+{"fn":"formatFile","args":["HELLO./x/**/*.json",false],"ok":"<file>HELLO./x/**/*.json</file>","post":true}
+{"fn":"formatFile","args":["",false],"ok":"<file></file>","post":true}
+{"fn":"formatFile","args":[":",true],"ok":"<file compressed=\"true\">:</file>","post":true}
+{"fn":"formatFile","args":["emoji 👍🏽 mix",false],"ok":"<file>emoji 👍🏽 mix</file>","post":true}
+{"fn":"formatFile","args":["ns:key.pathsrc/a/b.ts",false],"ok":"<file>ns:key.pathsrc/a/b.ts</file>","post":true}
+{"fn":"formatFile","args":[".leading",true],"ok":"<file compressed=\"true\">.leading</file>","post":true}
+{"fn":"formatFile","args":["ΣΊΣΥΦΟΣ",false],"ok":"<file>ΣΊΣΥΦΟΣ</file>","post":true}
+{"fn":"formatFile","args":["a😀b😀cemoji 👍🏽 mix",true],"ok":"<file compressed=\"true\">a😀b😀cemoji 👍🏽 mix</file>","post":true}
+{"fn":"formatFile","args":["  padded  src/a/b.ts",false],"ok":"<file>  padded  src/a/b.ts</file>","post":true}
+{"fn":"formatFile","args":["a.b.c",true],"ok":"<file compressed=\"true\">a.b.c</file>","post":true}
+{"fn":"formatFile","args":["emoji 👍🏽 mix",true],"ok":"<file compressed=\"true\">emoji 👍🏽 mix</file>","post":true}
+{"fn":"formatFile","args":["key_name-1",false],"ok":"<file>key_name-1</file>","post":true}
+{"fn":"formatFile","args":["é",true],"ok":"<file compressed=\"true\">é</file>","post":true}
+{"fn":"formatFile","args":["é😀",false],"ok":"<file>é😀</file>","post":true}
+{"fn":"formatFile","args":["ΣΊΣΥΦΟΣkey_name-1",false],"ok":"<file>ΣΊΣΥΦΟΣkey_name-1</file>","post":true}
+{"fn":"formatFile","args":["straße",true],"ok":"<file compressed=\"true\">straße</file>","post":true}
+{"fn":"formatFile","args":["ΣΊΣΥΦΟΣünïcödé",true],"ok":"<file compressed=\"true\">ΣΊΣΥΦΟΣünïcödé</file>","post":true}
+{"fn":"formatFile","args":["src/a/b.ts",false],"ok":"<file>src/a/b.ts</file>","post":true}
+{"fn":"formatFile","args":["ünïcödéé",false],"ok":"<file>ünïcödéé</file>","post":true}
+{"fn":"formatFile","args":["tab\tseparated",true],"ok":"<file compressed=\"true\">tab\tseparated</file>","post":true}
+{"fn":"formatFile","args":["emoji 👍🏽 mixsrc/a/b.ts",false],"ok":"<file>emoji 👍🏽 mixsrc/a/b.ts</file>","post":true}
+{"fn":"formatFile","args":["İstanbulstraße",true],"ok":"<file compressed=\"true\">İstanbulstraße</file>","post":true}
+{"fn":"formatFile","args":["hellotab\tseparated",true],"ok":"<file compressed=\"true\">hellotab\tseparated</file>","post":true}
+{"fn":"formatFile","args":["abc",false],"ok":"<file>abc</file>","post":true}
+{"fn":"formatFile","args":["emoji 👍🏽 mix  padded  ",true],"ok":"<file compressed=\"true\">emoji 👍🏽 mix  padded  </file>","post":true}
+{"fn":"formatFile","args":["{name} has {count} itemskey_name-1",false],"ok":"<file>{name} has {count} itemskey_name-1</file>","post":true}
+{"fn":"formatFile","args":["HELLOkey_name-1",true],"ok":"<file compressed=\"true\">HELLOkey_name-1</file>","post":true}
+{"fn":"formatFile","args":[":ns:key.path",true],"ok":"<file compressed=\"true\">:ns:key.path</file>","post":true}
+{"fn":"formatFile","args":[":ünïcödé",false],"ok":"<file>:ünïcödé</file>","post":true}
+{"fn":"formatFile","args":["日本語のテキストtrailing.",true],"ok":"<file compressed=\"true\">日本語のテキストtrailing.</file>","post":true}
+{"fn":"formatFile","args":["trailing.",false],"ok":"<file>trailing.</file>","post":true}
+{"fn":"formatFile","args":["{name} has {count} itemsa.b.c",false],"ok":"<file>{name} has {count} itemsa.b.c</file>","post":true}
+{"fn":"formatFile","args":["héllo wörld",true],"ok":"<file compressed=\"true\">héllo wörld</file>","post":true}
+{"fn":"formatFile","args":["👍🏽 thumbs",true],"ok":"<file compressed=\"true\">👍🏽 thumbs</file>","post":true}
+{"fn":"formatFile","args":["日本語",true],"ok":"<file compressed=\"true\">日本語</file>","post":true}
+{"fn":"formatFile","args":["ılık ırmak",true],"ok":"<file compressed=\"true\">ılık ırmak</file>","post":true}
+{"fn":"formatFile","args":["👨‍👩‍👧 family",true],"ok":"<file compressed=\"true\">👨‍👩‍👧 family</file>","post":true}
+{"fn":"formatFile","args":["a b",true],"ok":"<file compressed=\"true\">a b</file>","post":true}
+{"fn":"formatFile","args":["a😀b",true],"ok":"<file compressed=\"true\">a😀b</file>","post":true}
+{"fn":"formatFile","args":["a²b x½ y①",true],"ok":"<file compressed=\"true\">a²b x½ y①</file>","post":true}
+{"fn":"formatFile","args":["aⅠb Ⅻ",true],"ok":"<file compressed=\"true\">aⅠb Ⅻ</file>","post":true}
+{"fn":"formatFile","args":["a𐐀b 𝐀bc",true],"ok":"<file compressed=\"true\">a𐐀b 𝐀bc</file>","post":true}
+{"fn":"formatFile","args":["कि ٣٤",true],"ok":"<file compressed=\"true\">कि ٣٤</file>","post":true}
+{"fn":"renderGResource","args":[["key_name-1","trailing.","a"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    key_name-1\n    trailing.\n    a\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["","İstanbul","﻿boma:b:c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    \n    İstanbul\n    ﻿boma:b:c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a..b","emoji 👍🏽 mixab"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a..b\n    emoji 👍🏽 mixab\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["straße","a😀b😀c","key_name-1"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    straße\n    a😀b😀c\n    key_name-1\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["emoji 👍🏽 mix","line1\nline2ab"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    emoji 👍🏽 mix\n    line1\nline2ab\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["trailing.","ünïcödé"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    trailing.\n    ünïcödé\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[":","ünïcödé","hello"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    :\n    ünïcödé\n    hello\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["hello worldtrailing."]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    hello worldtrailing.\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a..b","hello","{name} has {count} items"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a..b\n    hello\n    {name} has {count} items\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ΣΊΣΥΦΟΣ{name} has {count} items","﻿boma😀b😀c","é"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ΣΊΣΥΦΟΣ{name} has {count} items\n    ﻿boma😀b😀c\n    é\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ns:key.pathHELLO"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ns:key.pathHELLO\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["İstanbulHELLO"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    İstanbulHELLO\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["  padded  ","a:b:c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n      padded  \n    a:b:c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["key_name-1"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    key_name-1\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["é{name} has {count} items"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    é{name} has {count} items\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[".leadinga:b:c",":",".leading"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    .leadinga:b:c\n    :\n    .leading\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["Hello Worlda..b","emoji 👍🏽 mix",".leading"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    Hello Worlda..b\n    emoji 👍🏽 mix\n    .leading\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["HELLO","日本語のテキスト"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    HELLO\n    日本語のテキスト\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["日本語のテキスト","﻿bom","a..b"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    日本語のテキスト\n    ﻿bom\n    a..b\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["straßeHELLO","{name} has {count} items","abchello world"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    straßeHELLO\n    {name} has {count} items\n    abchello world\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[".leading"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    .leading\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["  padded  ",""]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n      padded  \n    \n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["key_name-1","a😀b😀c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    key_name-1\n    a😀b😀c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["😀İstanbul","ΣΊΣΥΦΟΣ","ünïcödé"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    😀İstanbul\n    ΣΊΣΥΦΟΣ\n    ünïcödé\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["hello world"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    hello world\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a😀b😀c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a😀b😀c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a😀b😀c","tab\tseparated"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a😀b😀c\n    tab\tseparated\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["emoji 👍🏽 mix","abcstraße"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    emoji 👍🏽 mix\n    abcstraße\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[":","a"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    :\n    a\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["line1\nline2","İstanbul","﻿bomhello world"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    line1\nline2\n    İstanbul\n    ﻿bomhello world\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["./x/**/*.json","HELLO"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ./x/**/*.json\n    HELLO\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["hello world  padded  "]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    hello world  padded  \n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ns:key.path","ab","  padded  straße"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ns:key.path\n    ab\n      padded  straße\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["{name} has {count} items"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    {name} has {count} items\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["./x/**/*.json","a"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ./x/**/*.json\n    a\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["./x/**/*.json"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ./x/**/*.json\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ünïcödésrc/a/b.ts"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ünïcödésrc/a/b.ts\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["tab\tseparated"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    tab\tseparated\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ΣΊΣΥΦΟΣ"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ΣΊΣΥΦΟΣ\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[":","./x/**/*.json","hello"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    :\n    ./x/**/*.json\n    hello\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["HELLO","a.b.c",":"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    HELLO\n    a.b.c\n    :\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["😀","  padded  a😀b😀c","key_name-1"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    😀\n      padded  a😀b😀c\n    key_name-1\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["HELLO:","ünïcödé"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    HELLO:\n    ünïcödé\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["é"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    é\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["trailing."]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    trailing.\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["tab\tseparatedabc"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    tab\tseparatedabc\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["hello","ab"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    hello\n    ab\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["key_name-1","😀"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    key_name-1\n    😀\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["trailing.","é","a:b:c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    trailing.\n    é\n    a:b:c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["Hello World"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    Hello World\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["HELLO"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    HELLO\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["trailing.",".leading","hello world"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    trailing.\n    .leading\n    hello world\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["hello world","a😀b😀c","ΣΊΣΥΦΟΣ"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    hello world\n    a😀b😀c\n    ΣΊΣΥΦΟΣ\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["emoji 👍🏽 mix"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    emoji 👍🏽 mix\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ","hello world","ΣΊΣΥΦΟΣ./x/**/*.json"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ\n    hello world\n    ΣΊΣΥΦΟΣ./x/**/*.json\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["trailing.","a:b:cabc"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    trailing.\n    a:b:cabc\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["İstanbulHello World","abc"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    İstanbulHello World\n    abc\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["{name} has {count} items  padded  ","hello"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    {name} has {count} items  padded  \n    hello\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["日本語のテキスト","﻿bom"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    日本語のテキスト\n    ﻿bom\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[".leading","{name} has {count} items","İstanbul"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    .leading\n    {name} has {count} items\n    İstanbul\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a..b","hello world","﻿bom"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a..b\n    hello world\n    ﻿bom\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ΣΊΣΥΦΟΣ","./x/**/*.json","{name} has {count} itemsabc"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ΣΊΣΥΦΟΣ\n    ./x/**/*.json\n    {name} has {count} itemsabc\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["line1\nline2﻿bom","emoji 👍🏽 mix"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    line1\nline2﻿bom\n    emoji 👍🏽 mix\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["abc","😀"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    abc\n    😀\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["straße"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    straße\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["😀emoji 👍🏽 mix","trailing."]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    😀emoji 👍🏽 mix\n    trailing.\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["hello world",":","﻿bom"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    hello world\n    :\n    ﻿bom\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ΣΊΣΥΦΟΣstraße"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ΣΊΣΥΦΟΣstraße\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["emoji 👍🏽 mix","Hello World","src/a/b.ts"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    emoji 👍🏽 mix\n    Hello World\n    src/a/b.ts\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["emoji 👍🏽 mix","ns:key.path","key_name-1"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    emoji 👍🏽 mix\n    ns:key.path\n    key_name-1\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["line1\nline2"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    line1\nline2\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["tab\tseparated","  padded  "]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    tab\tseparated\n      padded  \n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["hello",".leading","İstanbul"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    hello\n    .leading\n    İstanbul\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a😀b😀c","straße"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a😀b😀c\n    straße\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["tab\tseparatedab","﻿bom","key_name-1"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    tab\tseparatedab\n    ﻿bom\n    key_name-1\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["İstanbul"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    İstanbul\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a.b.c","﻿bom"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a.b.c\n    ﻿bom\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ab"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ab\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a:b:ctab\tseparated","ns:key.path"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a:b:ctab\tseparated\n    ns:key.path\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a:b:c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a:b:c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[[".leading","HELLO"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    .leading\n    HELLO\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["key_name-1","😀","a"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    key_name-1\n    😀\n    a\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["straßea..b","Hello World﻿bom"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    straßea..b\n    Hello World﻿bom\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ΣΊΣΥΦΟΣ","key_name-1"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ΣΊΣΥΦΟΣ\n    key_name-1\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ΣΊΣΥΦΟΣ","./x/**/*.json","abca😀b😀c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ΣΊΣΥΦΟΣ\n    ./x/**/*.json\n    abca😀b😀c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a:b:c","日本語のテキスト"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a:b:c\n    日本語のテキスト\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["./x/**/*.jsonHELLO"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ./x/**/*.jsonHELLO\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["aabc"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    aabc\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ünïcödé","emoji 👍🏽 mixstraße","a:b:c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ünïcödé\n    emoji 👍🏽 mixstraße\n    a:b:c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["é","  padded  ","{name} has {count} itemstrailing."]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    é\n      padded  \n    {name} has {count} itemstrailing.\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["abca..b","é","ünïcödé"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    abca..b\n    é\n    ünïcödé\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["abc"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    abc\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ns:key.patha:b:c","Hello World","line1\nline2"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ns:key.patha:b:c\n    Hello World\n    line1\nline2\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["emoji 👍🏽 mix","Hello World"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    emoji 👍🏽 mix\n    Hello World\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["😀ΣΊΣΥΦΟΣ","ünïcödé"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    😀ΣΊΣΥΦΟΣ\n    ünïcödé\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["ünïcödétab\tseparated","hello",":"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    ünïcödétab\tseparated\n    hello\n    :\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["key_name-1","ΣΊΣΥΦΟΣ"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    key_name-1\n    ΣΊΣΥΦΟΣ\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["{name} has {count} items","﻿bom","a:b:c"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    {name} has {count} items\n    ﻿bom\n    a:b:c\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["a:b:c","a:b:c","ns:key.path"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    a:b:c\n    a:b:c\n    ns:key.path\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"renderGResource","args":[["b","a","B","é","10","9","a"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    b\n    a\n    B\n    é\n    10\n    9\n    a\n  </gresource>\n</gresources>\n","post":true}
+{"fn":"matchesFilter","args":["app.js",["generate-gresource.js","main.js"],[".js"]],"ok":true,"post":true,"from":{"source":"inputs","line":1,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["main.js",["generate-gresource.js","main.js"],[".js"]],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":2,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["generate-gresource.js",[],[".js"]],"ok":true,"post":true,"from":{"source":"inputs","line":3,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["ui/foo.ui",[],[".js"]],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":4,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["中文.js",[],[".js"]],"ok":true,"post":true,"from":{"source":"inputs","line":5,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["emoji😀.js",["main.js"],[".js"]],"ok":true,"post":true,"from":{"source":"inputs","line":6,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["",[],[".js"]],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":7,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["",[],[""]],"ok":true,"post":true,"from":{"source":"inputs","line":8,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["README",["README"],[]],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":9,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["x.mjs",[],[".js"]],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":10,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["x.mjs",[],[".js",".mjs"]],"ok":true,"post":true,"from":{"source":"inputs","line":11,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"matchesFilter","args":["main.js",["main.js","main.js"],[".js",".ts"]],"ok":{"$undefined":true},"post":true,"from":{"source":"inputs","line":12,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"formatFile","args":["app.js",false],"ok":"<file>app.js</file>","post":true,"from":{"source":"inputs","line":13,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"formatFile","args":["app.js",true],"ok":"<file compressed=\"true\">app.js</file>","post":true,"from":{"source":"inputs","line":14,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"formatFile","args":["中文/日本語.js",true],"ok":"<file compressed=\"true\">中文/日本語.js</file>","post":true,"from":{"source":"inputs","line":15,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"formatFile","args":["emoji 😀.svg",false],"ok":"<file>emoji 😀.svg</file>","post":true,"from":{"source":"inputs","line":16,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"formatFile","args":["",true],"ok":"<file compressed=\"true\"></file>","post":true,"from":{"source":"inputs","line":17,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"formatFile","args":["a&b<c>.html",false],"ok":"<file>a&b<c>.html</file>","post":true,"from":{"source":"inputs","line":18,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"formatFile","args":["../秘密/文件.json",true],"ok":"<file compressed=\"true\">../秘密/文件.json</file>","post":true,"from":{"source":"inputs","line":19,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"renderGResource","args":[[]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n\n  </gresource>\n</gresources>\n","post":true,"from":{"source":"inputs","line":20,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"renderGResource","args":[["<file>a.js</file>","<file compressed=\"true\">b.js</file>"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    <file>a.js</file>\n    <file compressed=\"true\">b.js</file>\n  </gresource>\n</gresources>\n","post":true,"from":{"source":"inputs","line":21,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"renderGResource","args":[["<file>中文.js</file>"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    <file>中文.js</file>\n  </gresource>\n</gresources>\n","post":true,"from":{"source":"inputs","line":22,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"renderGResource","args":[["<file>😀.js</file>","<file>日本語/タイトル.ui</file>"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    <file>😀.js</file>\n    <file>日本語/タイトル.ui</file>\n  </gresource>\n</gresources>\n","post":true,"from":{"source":"inputs","line":23,"file":"tests/characterization/gresource.inputs.jsonl"}}
+{"fn":"renderGResource","args":[["<file>a</file>\n<file>b</file>"]],"ok":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gresources>\n  <gresource prefix=\"/com/github/johnfactotum/Foliate\">\n    <file>a</file>\n<file>b</file>\n  </gresource>\n</gresources>\n","post":true,"from":{"source":"inputs","line":24,"file":"tests/characterization/gresource.inputs.jsonl"}}

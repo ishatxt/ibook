@@ -1,0 +1,37 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/pure-themes.js",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "pure-themes-rs",
+  "exports": [
+    {
+      "name": "themeFromJSON",
+      "file": "src/pure-themes.js",
+      "line": 8,
+      "params": [
+        {
+          "name": "fileName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "theme",
+          "ts_type": "{label?: string, light: {fg: string, bg: string, link: string}, dark: {fg: string, bg: string, link: string}}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{name: string, label: string, light: {fg: string, bg: string, link: string}, dark: {fg: string, bg: string, link: string}}",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

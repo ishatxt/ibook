@@ -1,0 +1,269 @@
+{"fn":"normalizeDateInput","args":["trailing."],"ok":{"date":"+trailing.","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["  padded  "],"ok":{"date":"+  padded  ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["line1\nline2"],"ok":{"date":"+line1\nline2","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ΣΊΣΥΦΟΣ"],"ok":{"date":"+ΣΊΣΥΦΟΣ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["é"],"ok":{"date":"+0000é","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["İstanbul"],"ok":{"date":"+İstanbul","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["straße"],"ok":{"date":"+straße","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["trailing.hello"],"ok":{"date":"+trailing.hello","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a😀b😀cline1\nline2"],"ok":{"date":"+a😀b😀cline1\nline2","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["é./x/**/*.json"],"ok":{"date":"+é./x/**/*.json","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["tab\tseparated"],"ok":{"date":"+tab\tseparated","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["src/a/b.ts"],"ok":{"date":"+src/a/b.ts","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":[":"],"ok":{"date":"+00000:","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["line1\nline2emoji 👍🏽 mix"],"ok":{"date":"+line1\nline2emoji 👍🏽 mix","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["Hello World"],"ok":{"date":"+Hello World","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["日本語のテキスト"],"ok":{"date":"+日本語のテキスト","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a😀b😀c"],"ok":{"date":"+a😀b😀c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["emoji 👍🏽 mix"],"ok":{"date":"+emoji 👍🏽 mix","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ns:key.path"],"ok":{"date":"+ns:key.path","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["😀"],"ok":{"date":"+0000😀","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["./x/**/*.json"],"ok":{"date":"+./x/**/*.json","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["﻿bom"],"ok":{"date":"+00﻿bom","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":[".leading"],"ok":{"date":"+.leading","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["key_name-1"],"ok":{"date":"+key_name-1","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["trailing.HELLO"],"ok":{"date":"+trailing.HELLO","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a"],"ok":{"date":"+00000a","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["hello"],"ok":{"date":"+0hello","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["hello world"],"ok":{"date":"+hello world","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["abc"],"ok":{"date":"+000abc","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["./x/**/*.jsonhello"],"ok":{"date":"+./x/**/*.jsonhello","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["hello world😀"],"ok":{"date":"+hello world😀","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a:b:c"],"ok":{"date":"+0a:b:c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":[""],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"normalizeDateInput","args":["  padded  ünïcödé"],"ok":{"date":"+  padded  ünïcödé","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["{name} has {count} items"],"ok":{"date":"+{name} has {count} items","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["src/a/b.ts😀"],"ok":{"date":"+src/a/b.ts😀","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["HELLO"],"ok":{"date":"+0HELLO","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a..b"],"ok":{"date":"+00a..b","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ünïcödé"],"ok":{"date":"+ünïcödé","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a..b{name} has {count} items"],"ok":{"date":"+a..b{name} has {count} items","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["./x/**/*.json{name} has {count} items"],"ok":{"date":"+./x/**/*.json{name} has {count} items","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["éHELLO"],"ok":{"date":"+éHELLO","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["  padded  hello world"],"ok":{"date":"+  padded  hello world","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["﻿bomtrailing."],"ok":{"date":"+﻿bomtrailing.","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a.b.c"],"ok":{"date":"+0a.b.c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["İstanbulsrc/a/b.ts"],"ok":{"date":"+İstanbulsrc/a/b.ts","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["aab"],"ok":{"date":"+000aab","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ékey_name-1"],"ok":{"date":"+ékey_name-1","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["ünïcödé﻿bom"],"ok":{"date":"+ünïcödé﻿bom","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["HELLOa"],"ok":{"date":"+HELLOa","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ns:key.pathtab\tseparated"],"ok":{"date":"+ns:key.pathtab\tseparated","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["aHello World"],"ok":{"date":"+aHello World","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["Hello Worldstraße"],"ok":{"date":"+Hello Worldstraße","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["key_name-1﻿bom"],"ok":{"date":"+key_name-1﻿bom","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["﻿bom:"],"ok":{"date":"+0﻿bom:","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["emoji 👍🏽 mix😀"],"ok":{"date":"+emoji 👍🏽 mix😀","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["HELLO  padded  "],"ok":{"date":"+HELLO  padded  ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ab"],"ok":{"date":"+0000ab","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":[":emoji 👍🏽 mix"],"ok":{"date":"+:emoji 👍🏽 mix","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a..bline1\nline2"],"ok":{"date":"+a..bline1\nline2","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["  padded  a.b.c"],"ok":{"date":"+  padded  a.b.c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["  padded  Hello World"],"ok":{"date":"+  padded  Hello World","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["key_name-1HELLO"],"ok":{"date":"+key_name-1HELLO","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["  padded  a"],"ok":{"date":"+  padded  a","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["key_name-1tab\tseparated"],"ok":{"date":"+key_name-1tab\tseparated","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["abstraße"],"ok":{"date":"+abstraße","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a..ba.b.c"],"ok":{"date":"+a..ba.b.c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["trailing.{name} has {count} items"],"ok":{"date":"+trailing.{name} has {count} items","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["﻿boma😀b😀c"],"ok":{"date":"+﻿boma😀b😀c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["hello﻿bom"],"ok":{"date":"+hello﻿bom","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ΣΊΣΥΦΟΣHello World"],"ok":{"date":"+ΣΊΣΥΦΟΣHello World","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["src/a/b.tssrc/a/b.ts"],"ok":{"date":"+src/a/b.tssrc/a/b.ts","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["trailing.a😀b😀c"],"ok":{"date":"+trailing.a😀b😀c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["src/a/b.tsa😀b😀c"],"ok":{"date":"+src/a/b.tsa😀b😀c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["éé"],"ok":{"date":"+00éé","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a😀b😀cemoji 👍🏽 mix"],"ok":{"date":"+a😀b😀cemoji 👍🏽 mix","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":[".leadingline1\nline2"],"ok":{"date":"+.leadingline1\nline2","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ünïcödéa😀b😀c"],"ok":{"date":"+ünïcödéa😀b😀c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ns:key.pathé"],"ok":{"date":"+ns:key.pathé","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["key_name-1emoji 👍🏽 mix"],"ok":{"date":"+key_name-1emoji 👍🏽 mix","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["😀a:b:c"],"ok":{"date":"+😀a:b:c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a:b:c{name} has {count} items"],"ok":{"date":"+a:b:c{name} has {count} items","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ns:key.patha:b:c"],"ok":{"date":"+ns:key.patha:b:c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a😀b😀ckey_name-1"],"ok":{"date":"+a😀b😀ckey_name-1","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["abc﻿bom"],"ok":{"date":"+abc﻿bom","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["hello world.leading"],"ok":{"date":"+hello world.leading","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a.b.ca"],"ok":{"date":"+a.b.ca","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["line1\nline2key_name-1"],"ok":{"date":"+line1\nline2key_name-1","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["./x/**/*.jsonns:key.path"],"ok":{"date":"+./x/**/*.jsonns:key.path","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["trailing.a"],"ok":{"date":"+trailing.a","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["éab"],"ok":{"date":"+00éab","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["src/a/b.tsa.b.c"],"ok":{"date":"+src/a/b.tsa.b.c","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["key_name-1straße"],"ok":{"date":"+key_name-1straße","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["line1\nline2  padded  "],"ok":{"date":"+line1\nline2  padded  ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["straße  padded  "],"ok":{"date":"+straße  padded  ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ünïcödé  padded  "],"ok":{"date":"+ünïcödé  padded  ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":[".leadinga"],"ok":{"date":"+.leadinga","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["hello worldhello world"],"ok":{"date":"+hello worldhello world","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":[":  padded  "],"ok":{"date":"+:  padded  ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["Hello World日本語のテキスト"],"ok":{"date":"+Hello World日本語のテキスト","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["héllo wörld"],"ok":{"date":"+héllo wörld","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["👍🏽 thumbs"],"ok":{"date":"+👍🏽 thumbs","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["日本語"],"ok":{"date":"+000日本語","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ılık ırmak"],"ok":{"date":"+ılık ırmak","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["👨‍👩‍👧 family"],"ok":{"date":"+👨‍👩‍👧 family","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a b"],"ok":{"date":"+000a b","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a😀b"],"ok":{"date":"+00a😀b","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a²b x½ y①"],"ok":{"date":"+a²b x½ y①","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["aⅠb Ⅻ"],"ok":{"date":"+0aⅠb Ⅻ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a𐐀b 𝐀bc"],"ok":{"date":"+a𐐀b 𝐀bc","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["कि ٣٤"],"ok":{"date":"+0कि ٣٤","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["Iı İi"],"ok":{"date":"+0Iı İi","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["K K k"],"ok":{"date":"+0K K k","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ſ s S"],"ok":{"date":"+0ſ s S","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["x‍y 👨‍👩‍👧"],"ok":{"date":"+x‍y 👨‍👩‍👧","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["a b c　d"],"ok":{"date":"+a b c　d","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["١٢٣ ٤٥"],"ok":{"date":"+١٢٣ ٤٥","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["𝟘𝟙 ²³"],"ok":{"date":"+𝟘𝟙 ²³","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["snake_case foo-bar o'neil"],"ok":{"date":"+snake_case foo-bar o'neil","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true}
+{"fn":"normalizeDateInput","args":["ǅungla Ǆ"],"ok":{"date":"+ǅungla Ǆ","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["one\r\ntwo threefour"],"ok":{"date":"+one\r\ntwo threefour","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["café café"],"ok":{"date":"+café café","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"normalizeDateInput","args":["ΣΑΣ σας ς"],"ok":{"date":"+ΣΑΣ σας ς","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true}
+{"fn":"getRegionEmoji","args":["Hello World"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["日本語のテキスト"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ns:key.path"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":[":"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["trailing."],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["😀"],"ok":"𬧢","post":true}
+{"fn":"getRegionEmoji","args":["ab"],"ok":"🇦🇧","post":true}
+{"fn":"getRegionEmoji","args":["tab\tseparated"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["  padded  "],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a.b.c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["﻿bom"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["é﻿bom"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a:b:c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ünïcödé"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a:b:cstraße"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["İstanbul"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a..b"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["./x/**/*.json"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["İstanbul.leading"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["{name} has {count} items"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":[""],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["  padded  ΣΊΣΥΦΟΣ"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["emoji 👍🏽 mix"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ΣΊΣΥΦΟΣ"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["emoji 👍🏽 mix  padded  "],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["hello"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["line1\nline2"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["HELLO"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["tab\tseparateda..b"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["abchello"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["hello{name} has {count} items"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["straße"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["étrailing."],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["src/a/b.ts"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["emoji 👍🏽 mixa:b:c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a😀b😀c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":[".leading"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["abc"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["hello world"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["key_name-1"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["HELLO﻿bom"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["aİstanbul"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["helloline1\nline2"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ΣΊΣΥΦΟΣ﻿bom"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["aabc"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["﻿bom  padded  "],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ns:key.path.leading"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["key_name-1HELLO"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["Hello World./x/**/*.json"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["é"],"ok":"🇪💦","post":true}
+{"fn":"getRegionEmoji","args":["HELLO./x/**/*.json"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a😀b😀c  padded  "],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["😀abc"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["éhello"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a.b.c./x/**/*.json"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["helloab"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ΣΊΣΥΦΟΣa:b:c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["src/a/b.tshello world"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["😀日本語のテキスト"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["emoji 👍🏽 mixab"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["﻿boma"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a.b.c:"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["straßea..b"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["Hello WorldHello World"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["éa..b"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["trailing.a😀b😀c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["  padded    padded  "],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a:b:cHello World"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ünïcödéhello world"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["::"],"ok":"🇟🇟","post":true}
+{"fn":"getRegionEmoji","args":["key_name-1src/a/b.ts"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["key_name-1ΣΊΣΥΦΟΣ"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["hello worldhello"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":[".leadingsrc/a/b.ts"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["hello worldabc"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["İstanbulsrc/a/b.ts"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["key_name-1./x/**/*.json"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ünïcödéemoji 👍🏽 mix"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["  padded  tab\tseparated"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["{name} has {count} itemsa:b:c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":[":{name} has {count} items"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a:b:cΣΊΣΥΦΟΣ"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["Hello WorldΣΊΣΥΦΟΣ"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ab😀"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["src/a/b.tsa.b.c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["﻿bomHello World"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["hellotab\tseparated"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["hello worldünïcödé"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["line1\nline2a..b"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":[":line1\nline2"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a😀b😀c./x/**/*.json"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":[".leading{name} has {count} items"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["aba:b:c"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["Hello Worldhello"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["abab"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["İstanbultrailing."],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["Hello Worldkey_name-1"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ns:key.path./x/**/*.json"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["HELLOstraße"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["héllo wörld"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["👍🏽 thumbs"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["日本語"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ılık ırmak"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["👨‍👩‍👧 family"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a b"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a😀b"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a²b x½ y①"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["aⅠb Ⅻ"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a𐐀b 𝐀bc"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["कि ٣٤"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["Iı İi"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["K K k"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ſ s S"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["x‍y 👨‍👩‍👧"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["a b c　d"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["١٢٣ ٤٥"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["𝟘𝟙 ²³"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["snake_case foo-bar o'neil"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ǅungla Ǆ"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["one\r\ntwo threefour"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["café café"],"ok":"","post":true}
+{"fn":"getRegionEmoji","args":["ΣΑΣ σας ς"],"ok":"","post":true}
+{"fn":"normalizeDateInput","args":["2024"],"ok":{"date":"+002024","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true,"from":{"source":"inputs","line":1,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["2024-02"],"ok":{"date":"+002024-02","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true,"from":{"source":"inputs","line":2,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["2024-02-29"],"ok":{"date":"+002024-02-29","isBCE":false,"yearOnly":false,"yearMonthOnly":false},"post":true,"from":{"source":"inputs","line":3,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["2024-02-29T12:34:56Z"],"ok":{"date":"+002024-02-29T12:34:56Z","isBCE":false,"yearOnly":false,"yearMonthOnly":false},"post":true,"from":{"source":"inputs","line":4,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["0001-01-01"],"ok":{"date":"+000001-01-01","isBCE":false,"yearOnly":false,"yearMonthOnly":false},"post":true,"from":{"source":"inputs","line":5,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["-0044-03-15"],"ok":{"date":"-000044-03-15","isBCE":true,"yearOnly":false,"yearMonthOnly":false},"post":true,"from":{"source":"inputs","line":6,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["-1"],"ok":{"date":"-000001","isBCE":true,"yearOnly":true,"yearMonthOnly":false},"post":true,"from":{"source":"inputs","line":7,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["0000"],"ok":{"date":"+000000","isBCE":false,"yearOnly":true,"yearMonthOnly":false},"post":true,"from":{"source":"inputs","line":8,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["--2024--05--"],"ok":{"date":"-002024-05","isBCE":true,"yearOnly":false,"yearMonthOnly":true},"post":true,"from":{"source":"inputs","line":9,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["abc-def"],"ok":{"date":"+000abc-def","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true,"from":{"source":"inputs","line":10,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["é-中文"],"ok":{"date":"+00000é-中文","isBCE":false,"yearOnly":false,"yearMonthOnly":true},"post":true,"from":{"source":"inputs","line":11,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":["-"],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true,"from":{"source":"inputs","line":12,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"normalizeDateInput","args":[""],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true,"from":{"source":"inputs","line":13,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["US"],"ok":"🇺🇸","post":true,"from":{"source":"inputs","line":14,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["cn"],"ok":"🇨🇳","post":true,"from":{"source":"inputs","line":15,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["jp"],"ok":"🇯🇵","post":true,"from":{"source":"inputs","line":16,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["GB"],"ok":"🇬🇧","post":true,"from":{"source":"inputs","line":17,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["é"],"ok":"🇪💦","post":true,"from":{"source":"inputs","line":18,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["中文"],"ok":"𣿒𥜬","post":true,"from":{"source":"inputs","line":19,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["😀"],"ok":"𬧢","post":true,"from":{"source":"inputs","line":20,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["U"],"ok":"","post":true,"from":{"source":"inputs","line":21,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":[""],"ok":"","post":true,"from":{"source":"inputs","line":22,"file":"tests/characterization/format.inputs.jsonl"}}
+{"fn":"getRegionEmoji","args":["1a"],"ok":"🇖🇦","post":true,"from":{"source":"inputs","line":23,"file":"tests/characterization/format.inputs.jsonl"}}

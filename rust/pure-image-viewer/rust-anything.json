@@ -1,0 +1,80 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/pure-image-viewer.js",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "pure-image-viewer-rs",
+  "exports": [
+    {
+      "name": "applyZoom",
+      "file": "src/pure-image-viewer.js",
+      "line": 8,
+      "params": [
+        {
+          "name": "scale",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "d",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "applyRotation",
+      "file": "src/pure-image-viewer.js",
+      "line": 16,
+      "params": [
+        {
+          "name": "rotation",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "degree",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "actionAvailability",
+      "file": "src/pure-image-viewer.js",
+      "line": 23,
+      "params": [
+        {
+          "name": "scale",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{zoomIn: boolean, zoomOut: boolean, zoomRestore: boolean}",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

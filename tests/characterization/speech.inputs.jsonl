@@ -1,0 +1,31 @@
+{"fn":"parseSSIPLine","args":["702 200 OK\r\n"]}
+{"fn":"parseSSIPLine","args":["701-1 200 OK\r\n"]}
+{"fn":"parseSSIPLine","args":["700 1 0 中文 😀\r\n"]}
+{"fn":"parseSSIPLine","args":["702 日本語の読み上げ\r\n"]}
+{"fn":"parseSSIPLine","args":["702 \r\n"]}
+{"fn":"parseSSIPLine","args":["702 200 OK\n"]}
+{"fn":"parseSSIPLine","args":["702 200 OK"]}
+{"fn":"parseSSIPLine","args":[""]}
+{"fn":"parseSSIPLine","args":["a"]}
+{"fn":"parseSSIPLine","args":["abc"]}
+{"fn":"parseSSIPLine","args":["abc "]}
+{"fn":"parseSSIPLine","args":["702\t200\tOK\r\n"]}
+{"fn":"parseSSIPLine","args":["\r\n"]}
+{"fn":"formatSpeakPayload","args":["Hello"]}
+{"fn":"formatSpeakPayload","args":["a\r\n.b\r\n.c"]}
+{"fn":"formatSpeakPayload","args":["中文\r\n.😀"]}
+{"fn":"formatSpeakPayload","args":[""]}
+{"fn":"formatSpeakPayload","args":["\r\n."]}
+{"fn":"formatSpeakPayload","args":["\r\n.."]}
+{"fn":"formatSpeakPayload","args":["line1\nline2"]}
+{"fn":"formatSpeakPayload","args":["日本語 & <speak>"]}
+{"fn":"parseVoiceRow","args":["voice\tja\tvariant"]}
+{"fn":"parseVoiceRow","args":["voice"]}
+{"fn":"parseVoiceRow","args":["voice\t"]}
+{"fn":"parseVoiceRow","args":["voice\tja\t"]}
+{"fn":"parseVoiceRow","args":["voice\tja\tvariant\textra"]}
+{"fn":"parseVoiceRow","args":[""]}
+{"fn":"parseVoiceRow","args":["\t\t"]}
+{"fn":"parseVoiceRow","args":["\t日本語\t😀"]}
+{"fn":"parseVoiceRow","args":["中文 voice\tzh-CN\tKangkang\tignored"]}
+{"fn":"parseVoiceRow","args":["malformed voice row"]}

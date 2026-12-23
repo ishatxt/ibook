@@ -1,0 +1,22 @@
+{"fn":"formatExcerpt","args":[{"a":{"b":"c"}}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[[]],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[true],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[["a",1]],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[0],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[null],"error":"Cannot destructure property 'pre' of 'object null' as it is null.","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"a":"b"}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":["x"],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"extra":{"keep":"v1"}}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"extra":{"keep":"v1"},"value":null}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"extra":{"keep":"v1"},"value":false}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"extra":{"keep":"v1"},"value":0}],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[[3,1,2]],"error":"Cannot read properties of undefined (reading 'replace')","error_type":"TypeError","post":true}
+{"fn":"formatExcerpt","args":[{"pre":"","match":"","post":""}],"ok":"<b></b>","post":true,"from":{"source":"inputs","line":1,"file":"tests/characterization/search.inputs.jsonl"}}
+{"fn":"formatExcerpt","args":[{"pre":"A & B < C > D \" E ' F","match":"<script>alert('x')</script>","post":"α &amp; β"}],"ok":"A &amp; B &lt; C &gt; D &quot; E &apos; F<b>&lt;script&gt;alert(&apos;x&apos;)&lt;/script&gt;</b>α &amp;amp; β","post":true,"from":{"source":"inputs","line":2,"file":"tests/characterization/search.inputs.jsonl"}}
+{"fn":"formatExcerpt","args":[{"pre":"日本語の前文","match":"検索結果","post":"後文 😀"}],"ok":"日本語の前文<b>検索結果</b>後文 😀","post":true,"from":{"source":"inputs","line":3,"file":"tests/characterization/search.inputs.jsonl"}}
+{"fn":"formatExcerpt","args":[{"pre":"مقدمة & نص","match":"نتيجة <بحث>","post":"خاتمة"}],"ok":"مقدمة &amp; نص<b>نتيجة &lt;بحث&gt;</b>خاتمة","post":true,"from":{"source":"inputs","line":4,"file":"tests/characterization/search.inputs.jsonl"}}
+{"fn":"formatExcerpt","args":[{"pre":"line\nbreak sep","match":" \"quoted\"","post":"\tend"}],"ok":"line\nbreak sep<b> &quot;quoted&quot;</b>\tend","post":true,"from":{"source":"inputs","line":5,"file":"tests/characterization/search.inputs.jsonl"}}
+{"fn":"formatExcerpt","args":[{"pre":"İstanbul","match":"Straße ΟΣ","post":"é"}],"ok":"İstanbul<b>Straße ΟΣ</b>é","post":true,"from":{"source":"inputs","line":6,"file":"tests/characterization/search.inputs.jsonl"}}

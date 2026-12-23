@@ -1,0 +1,14 @@
+{"fn":"formatLanguageMap","args":["plain title"]}
+{"fn":"formatLanguageMap","args":["中文标题"]}
+{"fn":"formatLanguageMap","args":["كتاب عربي"]}
+{"fn":"formatLanguageMap","args":["😀 emoji title"]}
+{"fn":"formatLanguageMap","args":[{"ja":"日本語のタイトル","en":"English title"}]}
+{"fn":"formatLanguageMap","args":[{"zh-Hant":"繁體書名","zh-Hans":"简体书名"}]}
+{"fn":"formatLanguageMap","args":[{"ar":"عنوان عربي","fa":"عنوان فارسی"}]}
+{"fn":"formatLanguageMap","args":[{}]}
+{"fn":"formatLanguageMap","args":[{"2":"numeric key first","b":"letter key"}]}
+{"fn":"formatLanguageMap","args":[{"":"empty key"}]}
+{"fn":"formatLanguageMap","args":[null]}
+{"fn":"formatLanguageMap","args":[]}
+{"fn":"formatLanguageMap","args":[{"$undefined":true}]}
+{"fn":"formatLanguageMap","args":[""]}

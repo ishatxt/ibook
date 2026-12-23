@@ -1,0 +1,13 @@
+{"fn":"tocParentIds","args":[[{"id":1,"label":"Chapter 1 第一章","subitems":[{"id":2,"label":"第一节","subitems":[{"id":3,"label":"😀 footnote"}]},{"id":2,"label":"duplicate id","subitems":[{"id":4,"label":"dupe parent"}]}]},{"id":5,"label":"第二部","subitems":[{"id":6,"label":"زاوية"}]}],3]}
+{"fn":"tocParentIds","args":[[{"id":1,"label":"Chapter 1 第一章","subitems":[{"id":2,"label":"第一节","subitems":[{"id":3,"label":"😀 footnote"}]},{"id":2,"label":"duplicate id","subitems":[{"id":4,"label":"dupe parent"}]}]},{"id":5,"label":"第二部","subitems":[{"id":6,"label":"زاوية"}]}],4]}
+{"fn":"tocParentIds","args":[[{"id":1,"label":"Chapter 1 第一章","subitems":[{"id":2,"label":"第一节","subitems":[{"id":3,"label":"😀 footnote"}]},{"id":2,"label":"duplicate id","subitems":[{"id":4,"label":"dupe parent"}]}]},{"id":5,"label":"第二部","subitems":[{"id":6,"label":"زاوية"}]}],2]}
+{"fn":"tocParentIds","args":[[{"id":1},{"id":2},{"subitems":[{"id":3}]}],3]}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":null}],1]}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":[]}],99]}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":[{"id":2}]}],null]}
+{"fn":"tocParentIds","args":[[],1]}
+{"fn":"tocParentIds","args":[null,1]}
+{"fn":"tocParentIds","args":[{"$undefined":true},1]}
+{"fn":"tocParentIds","args":[[{"id":1}]]}
+{"fn":"tocParentIds","args":[[{"id":0,"subitems":[{"id":-1}]}],-1]}
+{"fn":"tocParentIds","args":[[{"id":1}],1.5]}

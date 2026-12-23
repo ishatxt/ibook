@@ -1,0 +1,68 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/pure-speech.js",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "pure-speech-rs",
+  "exports": [
+    {
+      "name": "parseSSIPLine",
+      "file": "src/pure-speech.js",
+      "line": 7,
+      "params": [
+        {
+          "name": "line",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{code: string, end: boolean, text: string}",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "formatSpeakPayload",
+      "file": "src/pure-speech.js",
+      "line": 19,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseVoiceRow",
+      "file": "src/pure-speech.js",
+      "line": 27,
+      "params": [
+        {
+          "name": "row",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{name: string, lang?: string, variant?: string}",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "messages": true,
+  "end_state": "scaffold"
+}

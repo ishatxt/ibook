@@ -1,0 +1,68 @@
+{
+  "unit": "src/pure-themes.js",
+  "files": 1,
+  "fingerprint": "dab1efcfac717af7",
+  "file_sha256": {
+    "src/pure-themes.js": "9a5ec8f701930a5e6f7820798a47aa2962e01a2b2dc68a0d0396a1f469b7a844"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Asia/Kolkata"
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "en_IN.UTF-8"
+  },
+  "cases": 136,
+  "cases_hash": "ed0c01823decd9f1",
+  "coverage": {
+    "lines": 21,
+    "reached": 21,
+    "files": [
+      {
+        "file": "src/pure-themes.js",
+        "lines": 21,
+        "reached": 21,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 136,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "src/pure-themes.js"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v22.22.1",
+    "v8": "12.4.254.21-node.35",
+    "icu": "78.2",
+    "unicode": "17.0",
+    "tz": "2025c",
+    "cldr": "48.0",
+    "intl_locale": "en-IN"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/pure-themes",
+      "--inputs",
+      "tests/characterization/themes.inputs.jsonl",
+      "--count",
+      "100"
+    ],
+    "cwd": "../.."
+  }
+}

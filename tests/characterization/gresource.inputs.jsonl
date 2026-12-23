@@ -1,0 +1,24 @@
+{"fn":"matchesFilter","args":["app.js",["generate-gresource.js","main.js"],[".js"]]}
+{"fn":"matchesFilter","args":["main.js",["generate-gresource.js","main.js"],[".js"]]}
+{"fn":"matchesFilter","args":["generate-gresource.js",[],[".js"]]}
+{"fn":"matchesFilter","args":["ui/foo.ui",[],[".js"]]}
+{"fn":"matchesFilter","args":["中文.js",[],[".js"]]}
+{"fn":"matchesFilter","args":["emoji😀.js",["main.js"],[".js"]]}
+{"fn":"matchesFilter","args":["",[],[".js"]]}
+{"fn":"matchesFilter","args":["",[],[""]]}
+{"fn":"matchesFilter","args":["README",["README"],[]]}
+{"fn":"matchesFilter","args":["x.mjs",[],[".js"]]}
+{"fn":"matchesFilter","args":["x.mjs",[],[".js",".mjs"]]}
+{"fn":"matchesFilter","args":["main.js",["main.js","main.js"],[".js",".ts"]]}
+{"fn":"formatFile","args":["app.js",false]}
+{"fn":"formatFile","args":["app.js",true]}
+{"fn":"formatFile","args":["中文/日本語.js",true]}
+{"fn":"formatFile","args":["emoji 😀.svg",false]}
+{"fn":"formatFile","args":["",true]}
+{"fn":"formatFile","args":["a&b<c>.html",false]}
+{"fn":"formatFile","args":["../秘密/文件.json",true]}
+{"fn":"renderGResource","args":[[]]}
+{"fn":"renderGResource","args":[["<file>a.js</file>","<file compressed=\"true\">b.js</file>"]]}
+{"fn":"renderGResource","args":[["<file>中文.js</file>"]]}
+{"fn":"renderGResource","args":[["<file>😀.js</file>","<file>日本語/タイトル.ui</file>"]]}
+{"fn":"renderGResource","args":[["<file>a</file>\n<file>b</file>"]]}

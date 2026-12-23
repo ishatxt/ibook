@@ -1,0 +1,120 @@
+{"fn":"tocParentIds","args":[null,{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,2147483648],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,3],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":["a",1]}],100],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":2,"subitems":0},{},{"id":{"$num":"-Infinity"},"subitems":"x"}],{"$num":"-Infinity"}],"ok":[{"$num":"-Infinity"}],"post":true}
+{"fn":"tocParentIds","args":[null,-2.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,100],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":true},{"id":{"$num":"Infinity"},"subitems":{"a":"b"}}],42],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":0.5},{"id":-1,"subitems":0},{"id":-1,"subitems":["a",1]}],{"$undefined":true}],"ok":[-1,{"$undefined":true}],"post":true}
+{"fn":"tocParentIds","args":[[{"id":2147483648,"subitems":0}],{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":"x"},{"id":{"$num":"-0"}},{"id":0,"subitems":{}}],{"$num":"-Infinity"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":100,"subitems":"x"},{"id":{"$num":"Infinity"},"subitems":{"a":{"b":"c"}}}],2],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[["a",1],10],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},10],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,0.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1000,"subitems":{}}],{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,10],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":100,"subitems":0}],3],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[],{"$num":"-0"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[["a",1],{"$undefined":true}],"ok":[{"$undefined":true}],"post":true}
+{"fn":"tocParentIds","args":[[],{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[],2],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},3],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{},{"$undefined":true}],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},{"$num":"-0"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},2],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},2147483648],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},0],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[0,{"$undefined":true}],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":[0,{"$num":"Infinity"}],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":[[{"id":9007199254740992,"subitems":{}},{"id":{"$num":"Infinity"},"subitems":{"a":"b"}}],{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},1000],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1},{"subitems":{}}],10],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":-2.5,"subitems":["a",1]}],{"$num":"-0"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1000000,"subitems":true}],{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,42],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,0],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"a":"b"},0],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":[null,-1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},{"$num":"NaN"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,{"$num":"-Infinity"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},-1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},1000000],"ok":[],"post":true}
+{"fn":"tocParentIds","args":["x",42],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":10,"subitems":{"a":"b"}}],3],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{},{"subitems":[]},{"id":{"$num":"-Infinity"},"subitems":["a",1]}],{"$undefined":true}],"ok":[{"$num":"-Infinity"},{"$undefined":true}],"post":true}
+{"fn":"tocParentIds","args":[[],1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":true},{"id":-1}],0.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":{"$num":"-0"}},{"subitems":{}},{"id":100,"subitems":null}],0.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[["a",1],1000],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{},{"id":1,"subitems":true},{"id":{"$num":"Infinity"},"subitems":["a",1]}],-2.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,1000000],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[],10],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1000,"subitems":{"a":"b"}}],1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":{"$num":"NaN"},"subitems":{}},{"id":10,"subitems":{"a":{"b":"c"}}},{"id":2147483648,"subitems":{"a":"b"}}],0.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":3,"subitems":"x"},{"id":1000000,"subitems":0}],{"$undefined":true}],"ok":[3,{"$undefined":true}],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":"x"},{"id":-1,"subitems":{}}],9007199254740992],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"a":"b"},9007199254740992],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":[[{"id":0.5}],2],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,{"$num":"-0"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[],{"$num":"-Infinity"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":null},{"id":2147483648,"subitems":{}}],-2.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[["a",1],-1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,{"$num":"Infinity"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[],0.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[["a",1],{"$num":"-0"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":null},{"id":9007199254740992}],1000],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[true,100],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":["x",-1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"subitems":[]}],9007199254740992],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":{"$num":"-0"},"subitems":{}},{"id":-2.5,"subitems":true},{"id":{"$num":"-0"}}],{"$num":"-0"}],"ok":[{"$num":"-0"}],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},0.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[true,{"$undefined":true}],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":["x",{"$undefined":true}],"ok":[{"$undefined":true}],"post":true}
+{"fn":"tocParentIds","args":[[{"id":10,"subitems":[]}],3],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{},{"id":9007199254740992,"subitems":0},{"id":0.5,"subitems":{"a":{"b":"c"}}}],100],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"a":"b"},{"$num":"NaN"}],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},100],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,9007199254740992],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,1000],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1000,"subitems":{"a":{"b":"c"}}},{"id":0.5,"subitems":"x"}],42],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":{"$num":"Infinity"},"subitems":{}}],42],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1000000,"subitems":"x"}],{"$undefined":true}],"ok":[1000000,{"$undefined":true}],"post":true}
+{"fn":"tocParentIds","args":[[{"id":0,"subitems":["a",1]},{"id":-1,"subitems":null},{"id":0.5,"subitems":["a",1]}],{"$undefined":true}],"ok":[0.5,{"$undefined":true}],"post":true}
+{"fn":"tocParentIds","args":[[{"id":{"$num":"-Infinity"},"subitems":{"a":"b"}}],{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":9007199254740992},{"id":100}],{"$undefined":true}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":0}],1],"ok":[1],"post":true}
+{"fn":"tocParentIds","args":[[{"id":-2.5,"subitems":["a",1]},{"subitems":["a",1]}],9007199254740992],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},{"$num":"Infinity"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":2147483648,"subitems":null},{"id":3,"subitems":"x"},{"subitems":true}],2],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,{"$num":"NaN"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":["a",1]},{"id":2147483648},{"id":10}],9007199254740992],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":42,"subitems":0},{"id":{"$num":"Infinity"}}],{"$num":"-0"}],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[],42],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"$undefined":true},42],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[{"a":{"b":"c"}},42],"error":"(toc ?? []) is not iterable","error_type":"TypeError","post":true}
+{"fn":"tocParentIds","args":[[{"id":0,"subitems":{}}],-2.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,-7.5],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,0.1],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,0.30000000000000004],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,1e+21],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,1e-7],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,5e-324],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[null,1.7976931348623157e+308],"ok":[],"post":true}
+{"fn":"tocParentIds","args":[[{"id":1,"label":"Chapter 1 第一章","subitems":[{"id":2,"label":"第一节","subitems":[{"id":3,"label":"😀 footnote"}]},{"id":2,"label":"duplicate id","subitems":[{"id":4,"label":"dupe parent"}]}]},{"id":5,"label":"第二部","subitems":[{"id":6,"label":"زاوية"}]}],3],"ok":[1,2,3],"post":true,"from":{"source":"inputs","line":1,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1,"label":"Chapter 1 第一章","subitems":[{"id":2,"label":"第一节","subitems":[{"id":3,"label":"😀 footnote"}]},{"id":2,"label":"duplicate id","subitems":[{"id":4,"label":"dupe parent"}]}]},{"id":5,"label":"第二部","subitems":[{"id":6,"label":"زاوية"}]}],4],"ok":[1,2,4],"post":true,"from":{"source":"inputs","line":2,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1,"label":"Chapter 1 第一章","subitems":[{"id":2,"label":"第一节","subitems":[{"id":3,"label":"😀 footnote"}]},{"id":2,"label":"duplicate id","subitems":[{"id":4,"label":"dupe parent"}]}]},{"id":5,"label":"第二部","subitems":[{"id":6,"label":"زاوية"}]}],2],"ok":[1,2],"post":true,"from":{"source":"inputs","line":3,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1},{"id":2},{"subitems":[{"id":3}]}],3],"ok":[{"$undefined":true},3],"post":true,"from":{"source":"inputs","line":4,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":null}],1],"ok":[1],"post":true,"from":{"source":"inputs","line":5,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":[]}],99],"ok":[],"post":true,"from":{"source":"inputs","line":6,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1,"subitems":[{"id":2}]}],null],"ok":[],"post":true,"from":{"source":"inputs","line":7,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[],1],"ok":[],"post":true,"from":{"source":"inputs","line":8,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[null,1],"ok":[],"post":true,"from":{"source":"inputs","line":9,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[{"$undefined":true},1],"ok":[],"post":true,"from":{"source":"inputs","line":10,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1}]],"ok":[],"post":true,"from":{"source":"inputs","line":11,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":0,"subitems":[{"id":-1}]}],-1],"ok":[0,-1],"post":true,"from":{"source":"inputs","line":12,"file":"tests/characterization/toc.inputs.jsonl"}}
+{"fn":"tocParentIds","args":[[{"id":1}],1.5],"ok":[],"post":true,"from":{"source":"inputs","line":13,"file":"tests/characterization/toc.inputs.jsonl"}}

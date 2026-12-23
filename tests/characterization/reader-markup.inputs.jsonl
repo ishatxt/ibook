@@ -1,0 +1,17 @@
+{"fn":"prepareHTML","args":["  Hello   world  "]}
+{"fn":"prepareHTML","args":["<p>中文\r\n段落</p>\r\n<p>第二段  文本</p>"]}
+{"fn":"prepareHTML","args":["\u00a0\u3000<p>全角　空白</p>\ufeff"]}
+{"fn":"prepareHTML","args":["line1\nline2\t\tline3\rline4\r\nline5"]}
+{"fn":"prepareHTML","args":["😀  emoji   family 👨‍👩‍👧‍👦"]}
+{"fn":"prepareHTML","args":["\u2028\u2029\u2003\u2002x\u2003\u2002"]}
+{"fn":"prepareHTML","args":[""]}
+{"fn":"prepareHTML","args":["   \n\t  "]}
+{"fn":"prepareHTML","args":["<b>bold</b> &amp; <i>斜体</i>"]}
+{"fn":"prepareHTML","args":["a\r\nb\rc\nd"]}
+{"fn":"finalizePangoMarkup","args":["  hello\n\n\n\nworld  "]}
+{"fn":"finalizePangoMarkup","args":["&lt;b&gt; &amp; &gt; &quot; &#39; plain &"]}
+{"fn":"finalizePangoMarkup","args":["中文\n\n\n😀 &amp; عربي"]}
+{"fn":"finalizePangoMarkup","args":["\r\n\n\n\r\n"]}
+{"fn":"finalizePangoMarkup","args":["&amp;lt; &notlt; &AMP; &amp;amp;"]}
+{"fn":"finalizePangoMarkup","args":[""]}
+{"fn":"finalizePangoMarkup","args":["</b><i>x</i>\n\n\n<b>y</b>"]}

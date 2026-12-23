@@ -1,0 +1,49 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "src/pure-format.js",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "pure-format-rs",
+  "exports": [
+    {
+      "name": "normalizeDateInput",
+      "file": "src/pure-format.js",
+      "line": 8,
+      "params": [
+        {
+          "name": "str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "{date: string, isBCE: boolean, yearOnly: boolean, yearMonthOnly: boolean}",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "getRegionEmoji",
+      "file": "src/pure-format.js",
+      "line": 29,
+      "params": [
+        {
+          "name": "code",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

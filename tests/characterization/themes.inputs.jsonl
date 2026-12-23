@@ -1,0 +1,7 @@
+{"fn":"themeFromJSON","args":["plain.json",{"label":"Plain","light":{"fg":"#000000","bg":"#ffffff","link":"#0066cc"},"dark":{"fg":"#e0e0e0","bg":"#222222","link":"#77bbee"}}]}
+{"fn":"themeFromJSON","args":["custom.json",{"light":{"fg":"#111111","bg":"#fefefe","link":"#123456"},"dark":{"fg":"#eeeeee","bg":"#101010","link":"#abcdef"}}]}
+{"fn":"themeFromJSON","args":["日本語.json",{"label":"和テーマ 😀","light":{"fg":"#2e3440","bg":"#eceff4","link":"#5e81ac"},"dark":{"fg":"#d8dee9","bg":"#2e3440","link":"#88c0d0"}}]}
+{"fn":"themeFromJSON","args":["theme.with.dots.json",{"label":"عنوان عربي","light":{"fg":"#000","bg":"#fff","link":"#00f"},"dark":{"fg":"#fff","bg":"#000","link":"#0ff"}}]}
+{"fn":"themeFromJSON","args":["empty.json",{"light":{},"dark":{}}]}
+{"fn":"themeFromJSON","args":["partial.json",{"light":{"fg":"#123456"},"dark":{"bg":"#654321"}}]}
+{"fn":"themeFromJSON","args":["extra.json",{"label":"","light":{"fg":"#a","bg":"#b","link":"#c","extra":"drop"},"dark":{"fg":"#d","bg":"#e","link":"#f"},"unused":true}]}

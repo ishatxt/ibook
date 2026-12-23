@@ -1,0 +1,6 @@
+{"fn":"formatExcerpt","args":[{"pre":"","match":"","post":""}]}
+{"fn":"formatExcerpt","args":[{"pre":"A & B < C > D \" E ' F","match":"<script>alert('x')</script>","post":"α &amp; β"}]}
+{"fn":"formatExcerpt","args":[{"pre":"日本語の前文","match":"検索結果","post":"後文 😀"}]}
+{"fn":"formatExcerpt","args":[{"pre":"مقدمة & نص","match":"نتيجة <بحث>","post":"خاتمة"}]}
+{"fn":"formatExcerpt","args":[{"pre":"line\nbreak\u2028sep","match":"\u00a0\"quoted\"","post":"\tend"}]}
+{"fn":"formatExcerpt","args":[{"pre":"İstanbul","match":"Straße ΟΣ","post":"e\u0301"}]}
